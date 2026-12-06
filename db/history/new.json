@@ -1,602 +1,4053 @@
 [
   {
-    "title": "[Богдан Красюк] [Вольница] Houdini x Blender: Mini (2026)",
-    "url": "https://cloud.mail.ru/public/jqUk/o6QxXVndV",
-    "cloud": "Облако",
-    "category": "3D-моделирование"
-  },
-  {
-    "title": "[Татьяна Одринская] Бабки на дороге. Сезон 17. Рилсы (2026)",
-    "url": "https://cloud.mail.ru/public/TexC/QwTh1aco5",
+    "title": "[Татьяна Одринская] Бабки на дороге. Марафон по рилс. 16 сезон (2026)",
+    "url": "https://cloud.mail.ru/public/fkTy/PZeSurEkW",
     "cloud": "Облако",
     "category": "SEO & SMM"
   },
   {
-    "title": "[Александра Митрошина] Клуб Вести блог легко (Ноябрь 2026)",
-    "url": "https://cloud.mail.ru/public/PffC/V2pGDoHJf",
+    "title": "[Максим Котёнков] Клуб SEO мясо. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/Mvx9/uXN8N3CA9",
     "cloud": "Облако",
     "category": "SEO & SMM"
   },
   {
-    "title": "[Юрий Курилов] Мой первый агент (2026)",
-    "url": "https://cloud.mail.ru/public/r8cX/F7NkBmzyE",
+    "title": "[Игорь Алясьев] Дом на колесах. О чем не расскажут в автосалоне (2026)",
+    "url": "https://cloud.mail.ru/public/TNvi/j6UZzx4oW",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Владислав Казмирук] Книга автоэлектрика. Датчики. Неисправности и методы их диагностики (2025)",
+    "url": "https://cloud.mail.ru/public/GyHT/hvLoPxqxv",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Коллектив авторов] VIPER. Инструкция по ремонту мопедов 125-150 см. куб. (2008)",
+    "url": "https://cloud.mail.ru/public/6Mip/zrATFx9JG",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Никита Сидиенко] [TutorPlace] Перепродажа авто (2025)",
+    "url": "https://cloud.mail.ru/public/bjLC/KQTCoZijZ",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Андрей Бодров] King of the Road Lite. Продвинутый курс вождения мотоцикла (2025)",
+    "url": [
+      "https://www.mediafire.com/file/o0u8c32zuyfv4sd",
+      "https://www.mediafire.com/file/qwjaskk2elkwhu1",
+      "https://www.mediafire.com/file/gwgyl73gcjg3lui"
+    ],
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Антон Рагимов, Сергей Моряхин] [Наука вождения] Автоподбор для себя (2025)",
+    "url": [
+      "https://www.mediafire.com/file/wef77ngarpe4pie",
+      "https://www.mediafire.com/file/o4oh6ll1otrgixz"
+    ],
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Рамиль Каппасов] Разборы билетов ПДД 2025 (2025)",
+    "url": [
+      "https://www.mediafire.com/file/ai6mhz51ika3a8k",
+      "https://www.mediafire.com/file/hlzav6veqkuitkm"
+    ],
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[TutorPlace] Автоподбор (2025)",
+    "url": "https://cloud.mail.ru/public/yFQa/fGM4SQUZo",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Даниил Попов] [DSS Group] Школа автоподбора (2024)",
+    "url": [
+      "https://cloud.mail.ru/public/cupm/C1svRTQPr",
+      "https://cloud.mail.ru/public/PxjP/KEczYDn3B"
+    ],
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Дмитрий Федоров] [АвтоТема] Обучение диагностике автомобилей (2024)",
+    "url": "https://www.mediafire.com/file/5fqyj7dtk5mg2gc",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Mers Academy] Работа с электросхемами автомобилей (2024)",
+    "url": "https://www.mediafire.com/file/bch2uu3nzdlgsgr",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Елена Войтова] [Автошкола Приоритет] Теоретический курс ПДД. Интерактивный (2021)",
+    "url": "https://cloud.mail.ru/public/sA1a/aideXQwoC",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[FITLAB] Самообучение для механиков (2024)",
+    "url": [
+      "https://cloud.mail.ru/public/U8Di/sTCjUzito",
+      "https://cloud.mail.ru/public/pCv1/fr6tavV9S",
+      "https://cloud.mail.ru/public/EoER/Fjr5SriWZ",
+      "https://cloud.mail.ru/public/JAkz/tewtCL9s5"
+    ],
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Александр Шумский] Как обезопасить себя от штрафа. Памятка (2023)",
+    "url": "https://cloud.mail.ru/public/Poda/KWW1NbbUC",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Александр Шумский] Памятка Что делать при ДТП (2024)",
+    "url": "https://cloud.mail.ru/public/pwxj/Y7u1hX2Ek",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Motor State] Покраска автомобиля своими руками. Видео покраска автомобиля, кузовной ремонт, учебная программа (2016)",
+    "url": "https://cloud.mail.ru/public/wP2C/ryb4SvnVE",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Сергей Моряхин] [Наука вождения] Вождение без страха и заблуждений (2023)",
+    "url": "https://cloud.mail.ru/public/ReL7/BuPgDq8RD",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Эд Халилов] Автомобиль - моя крепость (2022)",
+    "url": "https://cloud.mail.ru/public/1tPG/LYtiHu8mU",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Udemy] Диплом инженера-автомобилестроителя (2022)",
+    "url": [
+      "https://disk.yandex.ru/d/iU4PdAwqQKNvGg",
+      "https://disk.yandex.ru/d/NoxdLAl_O6KH-A"
+    ],
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Станислав Касин, Владислав Казмирук] [Mers Academy] Чип-тюнинг. Как редактировать прошивки в WinOls (2021)",
+    "url": "https://disk.yandex.ru/d/BYikh_5uVy98IA",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Василий Руденко] [Вождениум] АвтоСвобода (2020)",
+    "url": [
+      "https://disk.yandex.ru/d/Tq34t1aagq5_rQ",
+      "https://disk.yandex.ru/d/qRvVVs7piz5B-g",
+      "https://disk.yandex.ru/d/CCoQquvWLcwlMA"
+    ],
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Александр Каминский] [Kaminsky Driving Academy] Как перестать бояться водить машину (2021)",
+    "url": "https://disk.yandex.ru/d/HQJwpjewVDmOOQ",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Алексей Пахомов] Теория двигателей внутреннего сгорания (2020)",
+    "url": "https://disk.yandex.ru/d/0dwCwxCOeqhU4Q?w=1",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Detailing Alarm] Онлайн курс обучения детейлингу (2018)",
+    "url": "https://disk.yandex.ru/d/OS1ijuoT6RYG0g",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Алексей Пахомов] Диагностика бензиновых двигателей: Експерт (2013)",
+    "url": "https://disk.yandex.ru/d/lwxvxDalernvSA",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Алексей Пахомов] Газообмен в современном бензиновом двигателе и методики его контроля (2014)",
+    "url": "https://disk.yandex.ru/d/YYR5AjrlKal6iA",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Алексей Пахомов] Автоэлектрик с нуля (полный курс) (2015)",
+    "url": [
+      "https://www.mediafire.com/file/9lv4kz9tpi8tkpk",
+      "https://www.mediafire.com/file/zjrdnz5ut9bvx3h"
+    ],
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Школа Автозвука] Набор из 16 платных продуктов",
+    "url": "https://www.mediafire.com/file/rt0suqskd6eh4ep",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Алексей Пахомов] «Дизель-мастер»",
+    "url": "https://disk.yandex.ru/d/ulaEHnKGO-wTBg",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Алексей Пахомов] Чип-тюнинг: базовые понятия и Автомобильные кондиционеры: диагностика, ремонт, заправка",
+    "url": "https://disk.yandex.ru/d/POCCjULhhyKbfw?w=1",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "Как сделать брелок с гос номером авто (Пароль: 8d1z&*Gm6DMw-infovip.biz)",
+    "url": "https://disk.yandex.ru/d/ZJy9p0bdbGPC2",
+    "cloud": "Облако",
+    "category": "Авто-мото"
+  },
+  {
+    "title": "[Эльнур Аббасов] Подписка на контент (Октябрь 2026)",
+    "url": "https://cloud.mail.ru/public/kovX/18weTEKvj",
     "cloud": "Облако",
     "category": "Бизнес"
   },
   {
-    "title": "[Ирина Булыгина] Система продаж мини-продуктов в блоге (2026)",
-    "url": "https://cloud.mail.ru/public/Wt3s/ZEr1sUfTX",
+    "title": "[Артур Хорошев] Клуб Контент-завод. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/juuu/CHPWTb4PL",
     "cloud": "Облако",
     "category": "Бизнес"
   },
   {
-    "title": "[Артур Хорошев] Клуб Контент-завод. Октябрь (2026)",
-    "url": "https://cloud.mail.ru/public/1fNt/c1jYrhhut",
+    "title": "[Михаил Гребенюк] Подписка на телеграм-канал Аномалия. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/yxeR/fk4NuY4cJ",
     "cloud": "Облако",
     "category": "Бизнес"
   },
   {
-    "title": "[Анна Данилова] Английский через науку (2026)",
-    "url": "https://cloud.mail.ru/public/f6oh/hyBVrUJBK",
+    "title": "[Денис Сергеев] 5 секретов управления микрокомандой (2026)",
+    "url": "https://cloud.mail.ru/public/jy6s/zF6VCjoMA",
+    "cloud": "Облако",
+    "category": "Бизнес"
+  },
+  {
+    "title": "[Денис Сергеев] Мудрый руководитель в 2027 году (2026)",
+    "url": "https://cloud.mail.ru/public/SdLu/ni6oQ1xDf",
+    "cloud": "Облако",
+    "category": "Бизнес"
+  },
+  {
+    "title": "[Денис Сергеев] HR-Система найма талантов в 2027 (2026)",
+    "url": "https://cloud.mail.ru/public/nxQA/Fsic4BLC4",
+    "cloud": "Облако",
+    "category": "Бизнес"
+  },
+  {
+    "title": "[Денис Сергеев] Эффективное управление бизнесом в 2027 (2026)",
+    "url": "https://cloud.mail.ru/public/Dyy4/GV8nZ4nuH",
+    "cloud": "Облако",
+    "category": "Бизнес"
+  },
+  {
+    "title": "[Денис Сергеев] Как увеличить прибыль в бизнесе (2026)",
+    "url": "https://cloud.mail.ru/public/UPsq/FeGULvBS2",
+    "cloud": "Облако",
+    "category": "Бизнес"
+  },
+  {
+    "title": "[Екатерина Медникова] Управленческий цикл для руководителей. Тариф Топ-менеджер. 45 поток Май (2026)",
+    "url": "https://cloud.mail.ru/public/CPpY/WWC25iVpz",
+    "cloud": "Облако",
+    "category": "Бизнес"
+  },
+  {
+    "title": "[Юлия Фишман] [Могу писать] То же, да не то (2026)",
+    "url": "https://cloud.mail.ru/public/uCku/n6M9iov6c",
     "cloud": "Облако",
     "category": "Дети и родители"
   },
   {
-    "title": "[Валерия Жукова] Развитие пространственных представлений. Игры и задания (2025)",
-    "url": "https://cloud.mail.ru/public/wMg9/Wqso7sMMH",
+    "title": "[Светлана Орлова] Занятие по письму (оценивание и «сложные» письма) (2026)",
+    "url": "https://cloud.mail.ru/public/WS8C/ERFSK9G1T",
     "cloud": "Облако",
     "category": "Дети и родители"
   },
   {
-    "title": "[Николай Ягодкин] [Advance] Учись Учиться 5–7 класс (2026)",
-    "url": "https://cloud.mail.ru/public/qWmV/WTXYV9eBH",
-    "cloud": "Облако",
-    "category": "Дети и родители"
-  },
-  {
-    "title": "[EDPRO] Дизайнер интерьеров. Тариф «Эксперт» (2026)",
-    "url": "https://cloud.mail.ru/public/vvRQ/bW79AQu44",
+    "title": "[Екатерина Ковалева] Мастерская Кати Ковалевой. Интенсив по атмосферной визуализации (2026)",
+    "url": "https://cloud.mail.ru/public/T5bg/9HckJfqeT",
     "cloud": "Облако",
     "category": "Дизайн и живопись"
   },
   {
-    "title": "[Юлия Блюм] Анализ мочи (2026)",
-    "url": "https://cloud.mail.ru/public/oZqZ/XqJWJjHtS",
+    "title": "[Станислав Брусилов] [Школа пейзажа] Зима. 7 состояний (2026)",
+    "url": "https://cloud.mail.ru/public/ucn3/3QFc754JB",
+    "cloud": "Облако",
+    "category": "Дизайн и живопись"
+  },
+  {
+    "title": "[Сергей Телидченко, Сергей Гуров] [Osnova Dsgn] Основа. Экспериментальная композиция (2023)",
+    "url": "https://cloud.mail.ru/public/uCT1/qFdjw3zQX",
+    "cloud": "Облако",
+    "category": "Дизайн и живопись"
+  },
+  {
+    "title": "[Ольга Романова] Баланс головы и шеи: роль подъязычной кости (2026)",
+    "url": "https://cloud.mail.ru/public/nLP9/pj6Xui9sV",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Ксения Глинкина] Сильная. Спокойная. Готовая. Подготовка к беременности и родам (2026)",
-    "url": "https://cloud.mail.ru/public/zwWy/53bbTwHT8",
+    "title": "[Алесь Улищенко] Клуб омоложения и оздоровления. Тазовое дно, менопауза, омоложение (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/dhuy/aXGgZkNkV",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Алена Ковальчук] Кладовая при простудных заболеваниях (2026)",
-    "url": "https://cloud.mail.ru/public/9wuR/u7U8JaJgk",
+    "title": "[Елена Гондорчин] Сила женщины. Тариф Top (2026)",
+    "url": "https://cloud.mail.ru/public/DpAS/x2y9AyLah",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Арина Чак] [Akusherstvo club] Подготовка к мягким родам (2024)",
-    "url": "https://cloud.mail.ru/public/5zRJ/YvkkeqCVg",
+    "title": "[Денис Сорокин] Экспресс-ползунок. Тариф Незаменимый (2026)",
+    "url": "https://cloud.mail.ru/public/CXTS/81yvw8QQJ",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Сергей Канюков] Мягкие роды (2026)",
-    "url": "https://cloud.mail.ru/public/JQEY/XSkoYTmCP",
+    "title": "[Галина Гарбузова] [garbuzova.pro] Школа здоровья. Депрессивные расстройства. Вирусы Герпеса. Нейровоспаление. 48 поток. Тариф Базовый (2026)",
+    "url": "https://cloud.mail.ru/public/cd63/MqyA3tSfF",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Сабина Байрамова] [BSS of medical school] Курс по фармакологии (2026)",
-    "url": "https://cloud.mail.ru/public/UBxH/wJLMKVLM1",
+    "title": "[Игорь Воронцов] Здравый клуб (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/PkSg/AYvt57ShR",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Сабина Байрамова] [BSS of medical school] Курс по биохимии (2026)",
-    "url": "https://cloud.mail.ru/public/UXuJ/tfZhVwc1j",
+    "title": "[Алена Ковальчук] Экспресс-лимфа! Скинь отеки и лишнюю жидкость за 2 дня (2026)",
+    "url": "https://cloud.mail.ru/public/LkUi/vHFLEADrR",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Ксения Глинкина] [Nutribody] Беременность и роды: подготовка и восстановление (2026)",
-    "url": "https://cloud.mail.ru/public/BbUy/wSKsptmWU",
+    "title": "[Денис Борисов] [SKI Coach] Гарантированный путь к красивому и уверенному катанию за 5 дней (2025)",
+    "url": "https://cloud.mail.ru/public/Dher/UbdtYvCcg",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Назгуль Аубакирова] Как вылечить кашель у ребёнка без таблеток, уколов и врачей — всего за несколько минут в день (2026)",
-    "url": "https://cloud.mail.ru/public/JRMp/7Y2BQhyd6",
+    "title": "[Виктор Картавенко, Татьяна Картавенко] [Клиника академиков Картавенко] Ядро здоровья — иммунная система. Тариф Стандарт (2026)",
+    "url": "https://cloud.mail.ru/public/Enmp/5x7abyZ2L",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Виктория Боровская] Тазовое НейроДно 3.0 (2026)",
-    "url": "https://cloud.mail.ru/public/xWtn/UkHqBzif6",
+    "title": "[Ксения Глинкина] [Nutribody] Волосы: причины и восстановление + Женское здоровье и менопауза. Тариф Два проекта вместе (2026)",
+    "url": "https://cloud.mail.ru/public/93kQ/qf735igyD",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Ирина Баранова, Татьяна Смольянинова] Дорожная карта женщины 30+. Как сохранить или вернуть здоровье? (2026)",
-    "url": "https://cloud.mail.ru/public/21Ms/tv7gieSob",
+    "title": "[Елена Иванова] [Humberto.2.0] Инсульт: как увидеть риск за годы до него и что делать в первые часы. Тариф 3 (2026)",
+    "url": "https://cloud.mail.ru/public/CDQY/2D5VsXE2z",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Алена Ковальчук] Витаминный сет D3. Натуральные саншайны для поднятия уровня витамина D3 (2026)",
-    "url": "https://cloud.mail.ru/public/vZJG/QPST2sz7G",
+    "title": "[Кристина Говоркова] Ручная коррекция + Блэйд (2026)",
+    "url": "https://cloud.mail.ru/public/BVoU/vPu4Zz43f",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Дмитрий Огнерубов] Протокол здорового сердца (2025)",
-    "url": "https://cloud.mail.ru/public/fzPg/UwH1Nr6Pn",
+    "title": "[Галина Гарбузова] [garbuzova.pro] Либидо: сексуальное влечение (2026)",
+    "url": "https://cloud.mail.ru/public/z4o7/FMi16obEm",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Галина Гарбузова] [garbuzova.pro] Перименопауза и менопаузальный период (2026)",
-    "url": "https://cloud.mail.ru/public/4P9G/JR3tXQRKr",
+    "title": "[Олег Агапэ, Глеб Асташев] Специалист остеокоррекции. Модуль 1. Базовые остеопатические технологии (2026)",
+    "url": "https://cloud.mail.ru/public/tArK/1VjEWu7WC",
     "cloud": "Облако",
     "category": "Здоровье и спорт"
   },
   {
-    "title": "[Андрей Гострый] Протокол «Инфекции мочевыводящих путей» (2026)",
-    "url": "https://cloud.mail.ru/public/pGg8/NPrdvnt3H",
-    "cloud": "Облако",
-    "category": "Здоровье и спорт"
-  },
-  {
-    "title": "[Андрей Гострый] Синдром Жильбера: от мифов до протокола поддержки (2026)",
-    "url": "https://cloud.mail.ru/public/GuB9/4j8XvZaSm",
-    "cloud": "Облако",
-    "category": "Здоровье и спорт"
-  },
-  {
-    "title": "[Виктор Картавенко, Татьяна Картавенко] Новая жизнь сосудов мозга. Пакет Первые результаты (2026)",
-    "url": "https://cloud.mail.ru/public/ekh4/nZPW5HPTn",
-    "cloud": "Облако",
-    "category": "Здоровье и спорт"
-  },
-  {
-    "title": "[Екатерина Тимохина] Все pro гормоны: как сохранить женское здоровье и не потерять при этом нервы и деньги (2026)",
-    "url": "https://cloud.mail.ru/public/QW1K/KbzCgJPsP",
-    "cloud": "Облако",
-    "category": "Здоровье и спорт"
-  },
-  {
-    "title": "[100_sv] Beauty гайд",
-    "url": "https://cloud.mail.ru/public/XE8e/2EmRmPfwd",
-    "cloud": "Облако",
-    "category": "Здоровье и спорт"
-  },
-  {
-    "title": "[100_sv] Экспресс похудение (2022)",
-    "url": "https://disk.yandex.ru/d/xWrUybsH8JRtmQ",
-    "cloud": "Облако",
-    "category": "Здоровье и спорт"
-  },
-  {
-    "title": "[100_sv] Бьюти гайд Уход за собой в домашних условиях (2021)",
-    "url": "https://disk.yandex.ru/d/fwJrV_DnFz-OJA",
-    "cloud": "Облако",
-    "category": "Здоровье и спорт"
-  },
-  {
-    "title": "[Екатерина Царская] Капсула 3.2026 Зима Wildberries (2026)",
-    "url": "https://cloud.mail.ru/public/LXrU/LLdMWLXn3",
+    "title": "[Елизавета Демченко] Пилочный маникюр (2026)",
+    "url": "https://cloud.mail.ru/public/RhMS/Z2FtGa1CY",
     "cloud": "Облако",
     "category": "Имидж и стиль"
   },
   {
-    "title": "[АСТ] Нейротренажер Шульте. Тренируй мозг за 5 минут в день. 30 дней тренировок (2026)",
-    "url": "https://cloud.mail.ru/public/VcTQ/UPZ9EHGAc",
+    "title": "[Татьяна Тимофеева] [Школа Шоппинга] Новогодний шопинг-гид от ШШ (2026)",
+    "url": "https://cloud.mail.ru/public/TGmr/WrKJCHgsh",
+    "cloud": "Облако",
+    "category": "Имидж и стиль"
+  },
+  {
+    "title": "[Григорий Пикельман] 300 способов заработка в 2027 году. Атлас возможностей для тех, кому 21–45 (2026)",
+    "url": "https://cloud.mail.ru/public/91kV/6UpaXzLsk",
     "cloud": "Облако",
     "category": "Книги, литература"
   },
   {
-    "title": "[Валерия Рослякова] Сериал-видеокурс «Иди кушать!». Тариф К столу (2026)",
-    "url": "https://cloud.mail.ru/public/1Yda/zsNB8bt5X",
+    "title": "[Джулио Деанджели] Гениальный метод обучения: Как учиться быстро и с удовольствием (2026)",
+    "url": "https://cloud.mail.ru/public/oQQb/XEd5PJJ2P",
+    "cloud": "Облако",
+    "category": "Книги, литература"
+  },
+  {
+    "title": "[Николай Гагарин] [Gift cookies] Карамель 2.0 (2026)",
+    "url": "https://cloud.mail.ru/public/7PW9/wSqgJApfq",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Ната Дунаевская] Домашние настойки (2026)",
-    "url": "https://cloud.mail.ru/public/SJyk/y1csA3xAR",
+    "title": "[Николай Гагарин] [Gift cookies] Карамель 1.0 (2026)",
+    "url": "https://cloud.mail.ru/public/19gT/qvYe7WJ9z",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Ната Дунаевская] Домашний ресторан 2.0 (2026)",
-    "url": "https://cloud.mail.ru/public/SSEB/jUfdtKA7G",
+    "title": "[Маша Шелушенко] [Welldone] Гастрономия. 10 поток. Тариф Гипер Шеф (2026)",
+    "url": "https://cloud.mail.ru/public/ndUd/ij5HQRs2u",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Алексей Пенкин] [Мясное ремесло] Сборник рецептов вареных ветчин и крупно-рубленых колбас (2026)",
-    "url": "https://cloud.mail.ru/public/5WgN/cTzzfctNF",
+    "title": "[Вера Никандрова] Кексы 2.0 (2026)",
+    "url": "https://cloud.mail.ru/public/mB57/2cGtRP4gL",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Мария Фомичева] Осень + три Не диеты. Тариф Максимум (2026)",
-    "url": "https://cloud.mail.ru/public/mULG/DXghug7QY",
+    "title": "[Мария Манахова] Роллы (2026)",
+    "url": "https://cloud.mail.ru/public/4FKc/ukDSpmuSV",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Денис Козловский, Дмитрий Козловский] [egor.team] Битва хлебов. Тариф В эфире и в записи (2026)",
-    "url": "https://cloud.mail.ru/public/555Z/jKEimMZEJ",
+    "title": "[Алёна Зефирка] [Ze.firka] Моти чизкейк (2026)",
+    "url": "https://cloud.mail.ru/public/1jjq/wF3ZsvThD",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Николай Гагарин] [Gift cookies] Сгущенка. 22 вкуса (2026)",
-    "url": "https://cloud.mail.ru/public/WAkz/A4PdkgwKh",
+    "title": "[Екатерина Меркулова] [Ketbakery] Сборник десертов (2026)",
+    "url": "https://cloud.mail.ru/public/Wt58/oaBZDpuu1",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Алина Павлова] [pavlova11alina] LUX Картошка. Тариф LUX (2026)",
-    "url": "https://cloud.mail.ru/public/qtJS/JkeGKrLYs",
+    "title": "[Маша Шелушенко] [Welldone] Новинки 11 потока Гастрономии (2026)",
+    "url": "https://cloud.mail.ru/public/1azk/hHXZCQ4Jq",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Елена Крохмаль] [Pastry-school] Торт Юбилейный + кекс Апероль (2026)",
-    "url": "https://cloud.mail.ru/public/iRkN/xNN4c1FiN",
+    "title": "[Xleb.tartin] Мини Чабатта (2026)",
+    "url": "https://cloud.mail.ru/public/g6Km/o2QATxxef",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Zefirki_marmelad] Мармеладные истории (2026)",
-    "url": "https://cloud.mail.ru/public/b2Y7/94meDyHfv",
+    "title": "[Анастасия Политыкина] [Anastasiya_bakery] Торт «Ёлочка шу» (2023)",
+    "url": "https://cloud.mail.ru/public/bJXF/o17fhoHNK",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Brutal_cakes] Закусочный торт Селедка под шубой (2026)",
-    "url": "https://cloud.mail.ru/public/1mQc/3pH5dC1Fb",
+    "title": "[СыроварКрым] Новогодний 26/27 (2026)",
+    "url": "https://cloud.mail.ru/public/VgUV/MYd4zPnpb",
     "cloud": "Облако",
     "category": "Кулинария"
   },
   {
-    "title": "[Юлия Кукса] Сборник закусок (2026)",
-    "url": "https://cloud.mail.ru/public/iWMS/wLBhiUuMx",
+    "title": "[Денис Сергеев] Разгоняем маркетинг. 3 рычага масштабирования (2026)",
+    "url": "https://cloud.mail.ru/public/qRLW/G6xoYpgr8",
     "cloud": "Облако",
-    "category": "Кулинария"
+    "category": "Маркетинг и реклама"
   },
   {
-    "title": "[Анастасия Паклина] Антикризисное предложение (фуршет) (2026)",
-    "url": "https://cloud.mail.ru/public/1sdn/UBGYHXnKU",
+    "title": "[Денис Сергеев] Секреты Контент-маркетинга из Китая (2026)",
+    "url": "https://cloud.mail.ru/public/oL2V/L5B87bzBA",
     "cloud": "Облако",
-    "category": "Кулинария"
+    "category": "Маркетинг и реклама"
   },
   {
-    "title": "[Ольга Войнова] [Школа Хлеба] Рождественская Елка на левито Мадре (2026)",
-    "url": "https://cloud.mail.ru/public/xEB3/eqTNWSmsw",
+    "title": "[Георгий Морев] Обучающий курс игры на гитаре: Guitar Start (2025)",
+    "url": "https://www.mediafire.com/file/ozmfwyba2e0n0v4",
     "cloud": "Облако",
-    "category": "Кулинария"
+    "category": "Музыка"
   },
   {
-    "title": "[Ната Дунаевская] Домашние настойки (2026)",
-    "url": "https://cloud.mail.ru/public/1WLp/Vmrw3mrkt",
+    "title": "[Юлия Кантонистова] Пение на английском без акцента. Базовый курс (2025)",
+    "url": "https://cloud.mail.ru/public/JDwA/aZNpoZ1bY",
     "cloud": "Облако",
-    "category": "Кулинария"
+    "category": "Музыка"
   },
   {
-    "title": "[Xleb.tartin] Цыпленок Тапака (2026)",
-    "url": "https://cloud.mail.ru/public/GppV/4YFgSx9vB",
+    "title": "[Борис Микрюков] Создание музыки от А до Я (2025)",
+    "url": [
+      "https://www.mediafire.com/file/nd1lbgmyb0ujlnl",
+      "https://www.mediafire.com/file/r7bk4wh5g80kkm1",
+      "https://www.mediafire.com/file/b9tfr7q33ijzggi",
+      "https://www.mediafire.com/file/h0w4l8bsgjuj2oy",
+      "https://www.mediafire.com/file/5mbn3vxygbzvfc4",
+      "https://www.mediafire.com/file/mmc5iwb8pjbol0l",
+      "https://www.mediafire.com/file/9pcnxpqsabu9m44"
+    ],
     "cloud": "Облако",
-    "category": "Кулинария"
+    "category": "Музыка"
   },
   {
-    "title": "[Яна Аршавская] Сборник рецептов Конфеты ручной работы (2026)",
-    "url": "https://cloud.mail.ru/public/cRyx/PUV9fbRxw",
+    "title": "[Катерина Браун, Марина Виноградова] Мастерство Голоса (2025)",
+    "url": "https://www.mediafire.com/file/8z7czjj6sz7krhr",
     "cloud": "Облако",
-    "category": "Кулинария"
+    "category": "Музыка"
   },
   {
-    "title": "[Елена Крохмаль] [Pastry-school] Семислойный шоколадный торт Сеттевели (2026)",
-    "url": "https://cloud.mail.ru/public/Fnzy/rEkMuwBgs",
+    "title": "[Юлия Кантонистова] Мелизмы. Часть 2 (2025)",
+    "url": "https://cloud.mail.ru/public/a5UK/zrmRY8js2",
     "cloud": "Облако",
-    "category": "Кулинария"
+    "category": "Музыка"
   },
   {
-    "title": "[Лилиана Соколовская] Марафон по нейронке Videoway. Тариф С нуля. Ноябрь (2026)",
-    "url": "https://cloud.mail.ru/public/KC5G/tfpQKKpaG",
+    "title": "[Юлия Кантонистова] Мелизмы. Базовый курс (2025)",
+    "url": "https://cloud.mail.ru/public/ABkY/WW1taQgYF",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Чэрил Портер] Освойте вокальные риффы, мелизмы и гибкость голоса (2024)",
+    "url": "https://cloud.mail.ru/public/Hv8r/ewxB4WXBU",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Чэрил Портер] Бум! Большая десятка! Вокальные упражнения для певцов (2024)",
+    "url": "https://cloud.mail.ru/public/bx6h/aRd1P5tmu",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юлия Кантонистова] Теория музыки. Часть 2 (2025)",
+    "url": "https://cloud.mail.ru/public/5Zih/RRMkFycRa",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юлия Кантонистова] Послушай! 3 часть (2025)",
+    "url": "https://www.mediafire.com/file/xel1w4wjahhn6rf",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юлия Кантонистова] Послушай! Базовый (2025)",
+    "url": "https://cloud.mail.ru/public/H97a/knoupNRfs",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юлия Кантонистова] Послушай! 2 часть (2025)",
+    "url": "https://www.mediafire.com/file/6cm7cxhqw2j5c3q",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Анатолий Грищенко] [TutorPlace] Музыкальная теория и гармония (2024)",
+    "url": "https://cloud.mail.ru/public/xgFd/nVzKxrgY2",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Павел Шаров] [TutorPlace] Актёр озвучивания (2025)",
+    "url": "https://cloud.mail.ru/public/dPxA/8iUwVMYSJ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] История музыки (2025)",
+    "url": "https://cloud.mail.ru/public/fJSF/zrjDLLHSk",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] FL Studio (2025)",
+    "url": "https://cloud.mail.ru/public/5aPJ/7wanG1GiU",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Как написать хит (2025)",
+    "url": "https://cloud.mail.ru/public/uv8j/nNfUju4dQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Дарья Манакова] Курс по высоким нотам UP&UP (2025)",
+    "url": "https://cloud.mail.ru/public/7Chj/hVzvRWzPL",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Уроки вокала (2025)",
+    "url": "https://cloud.mail.ru/public/VXpu/zXqWTnQMt",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Как играть на саксофоне (2025)",
+    "url": "https://cloud.mail.ru/public/V1r9/zvUZmdSpy",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Все про винил (2025)",
+    "url": "https://cloud.mail.ru/public/qE4i/qRFze2G8S",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Иван Захаренко] Гитара с нуля (2025)",
+    "url": "https://cloud.mail.ru/public/HxGz/iodo913Pu",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александр Владимиров] [FamousDJs] Профессия: Нейромузыкант (2025)",
+    "url": [
+      "https://www.mediafire.com/file/0ea1e2v1txmouil",
+      "https://www.mediafire.com/file/u82g6h55nn17en0",
+      "https://www.mediafire.com/file/46owv7nlad1e185"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Маленькая гитара — большие песни (2025)",
+    "url": "https://cloud.mail.ru/public/kLLD/jf8ZnftQ3",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Саунд-дизайн (2025)",
+    "url": "https://cloud.mail.ru/public/Wa7p/szuKuWv6F",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Диджеинг (2025)",
+    "url": "https://cloud.mail.ru/public/QXfr/GfhXYnCU9",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Как играть на гитаре (2025)",
+    "url": "https://cloud.mail.ru/public/Aa8Z/9XBPK92hP",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Опера и театр (2025)",
+    "url": "https://cloud.mail.ru/public/Ngbz/qt7xfwcH6",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TutorPlace] Битбоксер (2025)",
+    "url": "https://cloud.mail.ru/public/8shc/RNNJpos4F",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Алина Наниева] Я и мой голос (2025)",
+    "url": "https://cloud.mail.ru/public/D7Z7/GMAFmv5G3",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юлия Асадуллина] Основы импровизации: 3 базовых подхода (2025)",
+    "url": "https://cloud.mail.ru/public/vvkT/Q56p1RdMk",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александра Стройцева] Чистый голос - навсегда (2025)",
+    "url": "https://cloud.mail.ru/public/LrH1/NrTsweiam",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Алина Наниева] Кастинги для вокалистов (2025)",
+    "url": "https://cloud.mail.ru/public/DCjz/uKwhd3TnQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Артур Орлов] [LiveClasses] Основы сведения трека (2025)",
+    "url": "https://cloud.mail.ru/public/J7PW/X7rWLPpYP",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Леонид Александров] [Stepik] Азы музыкальной теории. Ноты и их запись (2025)",
+    "url": "https://cloud.mail.ru/public/kdDP/JufWPYMZF",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юлия Кантонистова] Интонирование. 3 часть. Вокальный курс (2025)",
+    "url": "https://cloud.mail.ru/public/xKYz/RWwk4xPJ1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юлия Кантонистова] Интонирование. 2 часть (2025)",
+    "url": "https://cloud.mail.ru/public/MRLU/oqAGFPuvL",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Nas] [MasterClass] Nas преподаёт искусство повествования в хип-хопе (2020)",
+    "url": "https://cloud.mail.ru/public/K7QB/h8jLm5C3W",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Том Морелло] [MasterClass] Том Морелло обучает игре на электрогитаре (2018)",
+    "url": "https://cloud.mail.ru/public/Z2Yu/sAsfN7npc",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Эльдар Гузаиров] Создание - монетезация - продвижение ИИ трека (2025)",
+    "url": "https://cloud.mail.ru/public/6PPL/BC1EgRh7Y",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Мэрайя Кэри] [MasterClass] Мэрайя Кэри учит использовать голос как инструмент (2022)",
+    "url": "https://cloud.mail.ru/public/BtEJ/oUp6yoKYa",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Джон Ледженд] [MasterClass] Джон Ледженд преподаёт написание песен (2024)",
+    "url": "https://cloud.mail.ru/public/tV1Y/m2GYfswk6",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Раиль Арсланов] Стань гитаристом. Научись петь и играть на гитаре + Король аккомпанемента (2025)",
+    "url": [
+      "https://cloud.mail.ru/public/nrnu/TCY9jSLd1",
+      "https://cloud.mail.ru/public/jXSA/ABV1ECFPg"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Анна Виленская, Иван Гостев] [Синхронизация] XX век: Рахманинов, Прокофьев, Шостакович (2024)",
+    "url": "https://cloud.mail.ru/public/GTNK/sa5bpStRg",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Анна Виленская] [Синхронизация] Как понимать музыку (2024)",
+    "url": "https://cloud.mail.ru/public/VUmv/iPwMDyY5K",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Armin van Buuren] [MasterClass] Armin van Buuren обучает созданию танцевальной музыки (2021)",
+    "url": "https://cloud.mail.ru/public/EYQZ/HJj3Q3zZq",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Deadmau5] [MasterClass] Курс по созданию электронной музыки от Deadmau5 (2020)",
+    "url": "https://cloud.mail.ru/public/yVav/9eL2gHptg",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Кристина Агилера] [MasterClass] Кристина Агилера преподаёт уроки вокала (2021)",
+    "url": "https://cloud.mail.ru/public/GeKn/SzAsaNoin",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ринго Старр] [MasterClass] Ринго Старр обучает игре на барабанах и творческому сотрудничеству (2024)",
+    "url": "https://cloud.mail.ru/public/4wve/thrXM8tKH",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Metallica] [MasterClass] Metallica учит быть группой (2024)",
+    "url": "https://cloud.mail.ru/public/rXuZ/jXniHupVS",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Timbaland] [MasterClass] Timbaland учит продюсированию и битмейкингу (2020)",
+    "url": "https://cloud.mail.ru/public/zuep/n4GkDxWdY",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ярмарка Сценариев] Конкурс «НейроКавер» (2025)",
+    "url": "https://cloud.mail.ru/public/eVbA/N8tj7vKNL",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Аркадий Романов] [Правое полушарие интроверта] Слушать винил: мейнстрим или качество (2024)",
+    "url": "https://cloud.mail.ru/public/APTk/un4gUBdCV",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Сэмюэл Андреев] [Peterson Academy] История западной музыки (2024)",
+    "url": "https://cloud.mail.ru/public/k1FY/UM7JybpLq",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Дарья Бадыгова] [Правое полушарие интроверта] Учимся петь. Вокал для начинающих (2025)",
+    "url": "https://cloud.mail.ru/public/TpWq/UZg1GSQWs",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Правое полушарие интроверта] Фонк: разбор музыковеда (2024)",
+    "url": "https://cloud.mail.ru/public/Nkn3/47Eqi4Xbw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Джон Каллиган] Вокал с John Kalligan (2025)",
+    "url": "https://cloud.mail.ru/public/D4kr/iJ4s1t1Wd",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Риба Макинтайр] [MasterClass] Риба Макинтайр – учит петь (лучшая кантри-певица США) (Часть 2 из 4) (2024)",
+    "url": "https://cloud.mail.ru/public/Gytk/o7KtMrjzK",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александр Сенько, Виктор Черненко] [ММОМА] Теория звука: ликбез (2025)",
+    "url": "https://cloud.mail.ru/public/hsRk/K6poGa5nu",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Надежда Рузанова] [Правое полушарие интроверта] Музыка в кино: всё о саундтреках (2024)",
+    "url": "https://cloud.mail.ru/public/8bkf/nmUZsBcu5",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Правое полушарие интроверта] Влияние ТикТока на современную музыку (2025)",
+    "url": "https://cloud.mail.ru/public/BamP/GBs2rYcyN",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Алексей Разумов] [Академия Сонграйтинга] Саунд дизайн в Serum (2024)",
+    "url": "https://cloud.mail.ru/public/3hky/8iz8WDuub",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Женя Татаринцева, Иван Романовский] [Resonance Music Academy] Production. Курс создания музыки с нуля до выпуска трека (2022)",
+    "url": [
+      "https://www.mediafire.com/file/tunwj8rab6smf2c",
+      "https://www.mediafire.com/file/v1vfivt2s61r14t",
+      "https://www.mediafire.com/file/dxo1120yzzfk7di"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ярослав Тимофеев] [Прямая речь] Колокольный звон и его эхо. Как колокола стали частью музыки, которую слушают миллионы (2024)",
+    "url": "https://www.mediafire.com/file/zti5bjl4x3a3hvx",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Дарья Блохина] Звуки (2022)",
+    "url": "https://www.mediafire.com/file/wfjm6s6ou92i15x",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[НИИДПО] Искусство фортепианной игры - исторический аспект (2017)",
+    "url": "https://www.mediafire.com/file/h0296igoy9s5pwq",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Олег Шаумаров] Про вокал (2024)",
+    "url": "https://www.mediafire.com/file/nj6r5oxn45i3jjt",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Udemy] Adobe Audition для начинающих: заставьте все звучать лучше! (2024)",
+    "url": "https://www.mediafire.com/file/ya712f03iwqw811",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Херби Хенкок] [MasterClass] Херби Хенкок – учит джазу (14 премий грэмми) (часть 1 из 2) (2016)",
+    "url": "https://cloud.mail.ru/public/dcvT/oafHXR6U5",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Риба Макинтайр] [MasterClass] Риба Макинтайр – учит петь (лучшая кантри-певица США) (часть 1 из 4) (2016)",
+    "url": "https://cloud.mail.ru/public/vPte/abZDGoA8x",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Udemy] Полный курс по экстрим вокалу (2023)",
+    "url": "https://cloud.mail.ru/public/e7my/EMjXibSom",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ярослав Тимофеев] [Прямая речь] Тишина в музыке. Может ли безмолвие стать искусством (2024)",
+    "url": "https://www.mediafire.com/file/mbllrzz6kp2yqnh",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Раиль Арсланов] Король акомпанемента (2022)",
+    "url": "https://www.mediafire.com/file/0rvomgf6xipy36d",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ирина Цуканова] [Improvination] Вокальный марафон Высокие ноты 1.0 (2021)",
+    "url": "https://cloud.mail.ru/public/kRma/BLCDkfSUk",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юрий Мальцев] [Konsa] Гитара для новичка (2019)",
+    "url": "https://cloud.mail.ru/public/efMT/dPwQQTBxF",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Андрей Аксенов] Магия DADGAD (Онлайн-марафон) (2024)",
+    "url": "https://cloud.mail.ru/public/qPdH/G1bX5xVtP",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Андрей Аксенов] Гитара: Базовый уровень (2024)",
+    "url": "https://cloud.mail.ru/public/tecr/XrnxRPbki",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[NataliKo] [Skybeat Music] Видео-курс игры на ханге (2023)",
+    "url": "https://cloud.mail.ru/public/LDVy/ZRpUe1SoX",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Павел Аксенов] [Akstar] Теперь я гитарист. Первый курс (2024)",
+    "url": "https://cloud.mail.ru/public/Lkpi/iFHzzhpaD",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Анна Виленская] [Архэ] Кто придумал рок? (2024)",
+    "url": "https://cloud.mail.ru/public/aLWG/M6yuthSaF",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Джими Джулс] [Production Music Live] Мастер-класс по производству живой музыки: Джими Джулс (2024)",
+    "url": "https://cloud.mail.ru/public/hYZx/fTcumiyfS",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Роман Алексеев] [Анатомия музыки] Секреты джазового аккомпанемента + Практикум Джазовая импровизация (2024)",
+    "url": "https://www.mediafire.com/file/ii3u3xtor2dt7bc",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Cymatics] Курс производства двойственности киматики (2024)",
+    "url": "https://cloud.mail.ru/public/x7GD/zzhm3REXj",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Udemy] Ableton Live 101: основы EQ для начинающих (2024)",
+    "url": "https://www.mediafire.com/file/2qp8srqtiokbdg4",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Алена Кравченко] Вокальное мастерство (2023)",
+    "url": "https://cloud.mail.ru/public/MjRi/3SaFT4rRM",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Людмила Шатунова] [puzzlebrain] Основы вокального искусства: что нужно знать новичку (2022)",
+    "url": "https://cloud.mail.ru/public/5FiZ/UwFVNBSVq",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Никифор Бякин] [puzzlebrain] Компьютерная музыка создай свой первый трек в FL Studio (2021)",
+    "url": "https://cloud.mail.ru/public/wMY7/f1vFrUKQT",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Никифор Бякин] [puzzlebrain] Замиксуй свой трек: создание хип-хоп-бита в FL Studio (2022)",
+    "url": "https://cloud.mail.ru/public/V1dX/mT8g1Qtqw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Никифор Бякин] [puzzlebrain] Звуковая обработка: теория и практика для новичков (2022)",
+    "url": "https://cloud.mail.ru/public/9erP/pBM6oxJYM",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Udemy] Тренер по вокалу и перекрестное обучение певцов (2024)",
+    "url": "https://cloud.mail.ru/public/2ySK/iY4qok6XM",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александр Остапенко] [Студия ритма] PROдвинутый курс «Копилка ритмов» (2023)",
+    "url": "https://cloud.mail.ru/public/4Yi6/V5ECRf8Cv",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Кирилл Плешаков-Качалин] Пение природным голосом (2023)",
+    "url": "https://cloud.mail.ru/public/Uak3/RgYxQTrab",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Алексей Дворцов] [Fl-StudioPro] Создание танцевальной Pop композиции с нуля в FL Studio (2018)",
+    "url": "https://cloud.mail.ru/public/enfS/HS7A1AiSQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юлия Асадуллина] Latina-челлендж. Босса-нова, самба, сальса, ча-ча-ча, регги (2023)",
+    "url": "https://cloud.mail.ru/public/72ng/fa5ZDchxH",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Николай Мищенко] [Синхронизация] Как слушать джаз (2022)",
+    "url": "https://cloud.mail.ru/public/YDZa/QZTk64ziB",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Женя Францева] [ROCK VOX] Путь дракона. Пакет Пройду Сам I + (2023)",
+    "url": "https://cloud.mail.ru/public/LjDi/jh4uBEkpG",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Женя Францева] [ROCK VOX] Онлайн-курс по экстремальному и рок вокалу (2023)",
+    "url": "https://cloud.mail.ru/public/2bMx/BpwPsXwmy",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Артур Орлов] [LiveClasses] Steinberg Cubase: быстрый старт (2023)",
+    "url": "https://cloud.mail.ru/public/iswL/LrU2MM8gn",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Артур Орлов] [ProfileSchool] Работа со звуком в Reaper (гибридный) (2021)",
+    "url": [
+      "https://www.mediafire.com/file/5kwfj14oqxei5p9",
+      "https://www.mediafire.com/file/z1b2frj9bbk9xsx"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Кирилл Гладков] [Магистерия] История джаза: герои, школы, стили (2023)",
+    "url": "https://cloud.mail.ru/public/xwVM/q4WZXVwPn",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Константин Жиляков] Путеводитель по 90-м. Видео, шансон и рок (2023)",
+    "url": "https://cloud.mail.ru/public/RF6U/66XL7G9F8",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Михаил Долгов] [Dolgov Drums] Курс для начинающих барабанщиков Простые ритмы (2023)",
+    "url": "https://cloud.mail.ru/public/NJDQ/nYxgJLC9E",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Mr. Frenkie] Всё, чему я научился за 17 лет. Все 22 стрима (2022)",
+    "url": [
+      "https://cloud.mail.ru/public/T6LW/nmVdWZqeU",
+      "https://cloud.mail.ru/public/tPq5/LuaLowC5z",
+      "https://cloud.mail.ru/public/tLwL/Y3jmdgVPU"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Иван Юрченко] [IY Beats] Курс по созданию музыки 9 поток WEB-DL + дополнительные файлы (2021)",
+    "url": [
+      "https://cloud.mail.ru/public/uEzv/j3TDbGo7J",
+      "https://cloud.mail.ru/public/yJnY/xAhvJmDzc",
+      "https://cloud.mail.ru/public/45qy/KeG5CHca9",
+      "https://cloud.mail.ru/public/SU1g/Zus6irnhT"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Beyond The Guitar] Путешествие в мир фингерстайла - 90 дней к красивой игре (2023)",
+    "url": "https://cloud.mail.ru/public/ASr9/YF3z3Zmwn",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Dauwd Al Hilali] [IO Music Academy] Как я продюсирую с Dauwd (2023)",
+    "url": "https://cloud.mail.ru/public/YZSP/rJFFxoQyY",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Игорь Гурский] Губная гармошка. Основы (2022)",
+    "url": "https://cloud.mail.ru/public/NegH/ZrcPNpfDy",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Наталья Макарова] [PimaSchool] Вокал с нуля (2022)",
+    "url": [
+      "https://cloud.mail.ru/public/jupF/Z5MmojMYr",
+      "https://cloud.mail.ru/public/vfgU/MGNJNVq8S",
+      "https://cloud.mail.ru/public/doCW/Ad1qBamEj"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Артур Орлов] [LiveClasses] Logic Pro X: быстрый старт (2018)",
+    "url": "https://cloud.mail.ru/public/fV5j/JTPX13pmf",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Cymatics] Учебный курс по производству Cymatics Zodiac III (2023)",
+    "url": "https://cloud.mail.ru/public/RPnC/w4C9hZHLn",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александра Попова] Вокал для начинающих (2023)",
+    "url": "https://cloud.mail.ru/public/FLfC/MvVrgvyYC",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Вероника Копытина] [Гитарная школа Никиты Болдырева] Теория музыки для гитаристов (2023)",
+    "url": "https://cloud.mail.ru/public/F5aE/UJ634TjwE",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Jak Bradley] [Skillshare] Узнайте, как диджеить, используя только свой ноутбук: диджейское оборудование не требуется (2022)",
+    "url": "https://cloud.mail.ru/public/qG2s/5u47tyNs9",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Jacob Lamb] [Skillshare] Изучите распространенные голоса на гитаре (2022)",
+    "url": "https://cloud.mail.ru/public/ujEQ/6eaP3M55a",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Colin Pink] [Mix With The Masters] Front of House #1 — The World Of Hans Zimmer (2022)",
+    "url": "https://cloud.mail.ru/public/bh6m/FBqV8Df9E",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Павел Уоллен] Укрощение Harmor. Профессиональный синтез звука (2022)",
+    "url": "https://cloud.mail.ru/public/NZ7r/MApukgQdR",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Big Room Sound] Звуки механизмов (2022)",
+    "url": "https://disk.yandex.ru/d/ALBYLMvBwQNh7A",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Лука Претолези] [MyMixLab] Сведение звукового дизайна (2022)",
+    "url": "https://disk.yandex.ru/d/8PmGsupIZZi2zA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Warp Academy] Звуковое оформление с помощью Wavetable (2021)",
+    "url": "https://disk.yandex.ru/d/Dogoryklqw2LZw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Эван Саттон] [LinkedIn Learning] Сведение и звуковое оформление: Эффекты модуляции (2021)",
+    "url": "https://disk.yandex.ru/d/2vOLBfIAIZuubA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Омар Мехо] [Udemy] Ableton Live - Мастер-класс по звуковому дизайну баса (2022)",
+    "url": "https://disk.yandex.ru/d/U7N1kxtHKCJLtg",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Epic Stock Media] Звуки Гуманоидных существ (2022)",
+    "url": "https://disk.yandex.ru/d/L_Tna9ybjUo5zg",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Андрей Некипелов] [Konsa] Фингерстайл укулеле (2021)",
+    "url": "https://disk.yandex.ru/d/4ZPFfhF-TU3fnQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[MediaLife] Трек с нуля до готового результата в FL Studio. Курс 3 в 1 (2019)",
+    "url": [
+      "https://disk.yandex.ru/d/pxYsCKdjpg2oKQ",
+      "https://disk.yandex.ru/d/wBK8H2YnIfyQdQ"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Шейла Э.] [MasterClass] Шейла Э. Преподает игру на барабанах и перкуссии (2022)",
+    "url": "https://disk.yandex.ru/d/dZzOpRnZ3A25WQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ринго Старр] [MasterClass] Ринго Старр Преподает Игру на барабанах и Творческое сотрудничество (2022)",
+    "url": "https://disk.yandex.ru/d/-N_ZSHPPGz382g",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Джон Ледженд] [MasterClass] Джон Ледженд учит писать песни (2022)",
+    "url": [
+      "https://disk.yandex.ru/d/AsCNM8NrGMO8ZA",
+      "https://disk.yandex.ru/d/Zs_MvFnG1b6HwQ",
+      "https://disk.yandex.ru/d/yO_Tt64qXz4qvQ"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Questlove] [MasterClass] Questlove учит музыкальному кураторству и диджеингу (2022)",
+    "url": "https://disk.yandex.ru/d/rYavkwinJD4Wjg",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Вострецов] Мастер голоса (2022)",
+    "url": [
+      "https://disk.yandex.ru/d/2hg8qbKreXTA1w",
+      "https://disk.yandex.ru/d/NCLLNc0940cSsg"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Udemy] Курс Adobe Audition CC — аудиопроизводство для озвучивания (2022)",
+    "url": "https://disk.yandex.ru/d/SOzSh_PVCSb4FQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Питер Бейкер, Кэти Броуди] [Udemy] Озвучка и Голоса персонажей для видеоигр и анимации (2022)",
+    "url": [
+      "https://disk.yandex.ru/d/Rg59UozgwqpQYw",
+      "https://disk.yandex.ru/d/iC3C6N1O78TCNw"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Амит Триведи] [FrontRow] Научитесь сочинять музыку (2020)",
+    "url": "https://disk.yandex.ru/d/v6Si3gN9ZgSWFw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Павел Аксенов] [Akstar] Гитара за 8 недель. Быстрый старт (2022)",
+    "url": "https://disk.yandex.ru/d/OBKf8_6cu2y9Ow",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александр Фельдман] [Konsa] Поп-музыка на классической гитаре (2019)",
+    "url": [
+      "https://disk.yandex.ru/d/Rel4ElzViwRDTA",
+      "https://disk.yandex.ru/d/Fk_EtZWKRa3Kag",
+      "https://disk.yandex.ru/d/PF-5ssnGa4U54g"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ира Александрова] [Konsa] Классическая гитара (2019)",
+    "url": [
+      "https://disk.yandex.ru/d/YrzGgZu5_tuiVQ",
+      "https://disk.yandex.ru/d/GskdoyeqReaE3w"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Максим Ярушкин] Фингерстайл специи. Курс Макса Ярушкина, Gofingerstyle (2019)",
+    "url": "https://disk.yandex.ru/d/SWT7UGyKmTy_sw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Максим Ярушкин] Блюз на акустике (2020)",
+    "url": "https://disk.yandex.ru/d/mniqy1Ey5z409g",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Марина Юракова] [Konsa] Лёгкие пьесы для фортепиано, которые звучат сложно (2021)",
+    "url": "https://disk.yandex.ru/d/4bO_v8VxEzEx-g",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Андрей Аксёнов] Фингерстайл Аранжировка (2022)",
+    "url": [
+      "https://disk.yandex.ru/d/0RuCCGjozMPx2w",
+      "https://disk.yandex.ru/d/EegNz3Sfb9zuSg"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Андрей Аксёнов] Фингерстайл: Начало (2022)",
+    "url": [
+      "https://disk.yandex.ru/d/sHzornial0XPAQ",
+      "https://disk.yandex.ru/d/bc780RE1Gx1Yig"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ирина Долматова, Игорь Старков] [pianoeveryday] Фортепианные переложения классики для начинающих (2022)",
+    "url": "https://disk.yandex.ru/d/VUunD8onpKwvSA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Cymatics] Dreams звуковая коллекция (2022)",
+    "url": "https://disk.yandex.ru/d/7-cnWpL95qCk_w",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Юра Фауст] [Beatmo] Звукорежиссура 2.0 (2020)",
+    "url": [
+      "https://disk.yandex.ru/d/qL_TeCzkIoSlwA",
+      "https://disk.yandex.ru/d/Jma4DyhIk-oFWQ"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ирина Долматова] Видеокурс по фортепиано «Средний уровень» (2021)",
+    "url": [
+      "https://disk.yandex.ru/d/P3EIEaJatr28xQ",
+      "https://disk.yandex.ru/d/rdwAX14w3x9isQ"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Nail The Mix] Tue Madsen - Mixed «Monstrocity» by Meshuggah (2017)",
+    "url": [
+      "https://disk.yandex.ru/d/ZnImV4tSwsHN1g",
+      "https://disk.yandex.ru/d/Rt89koxXs_sx9g"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Слава Маковский] Все ноты с аппликатурой / All Tutorials with fingers suggestions (2022)",
+    "url": "https://disk.yandex.ru/d/OfxbYaOTpU649g",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Максим Ярушкин] Аккордовая камасутра 2 (2020)",
+    "url": "https://disk.yandex.ru/d/Hwffc1ZCEdpQ_w",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Томас Кокран] [Groove3] Объяснение микширования электронных барабанов (2022)",
+    "url": "https://disk.yandex.ru/d/_WCk6Fe1tVDA-Q",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Micah Blake] [Udemy] Полный курс игры на баритон-укулеле (2019)",
+    "url": "https://disk.yandex.ru/d/oOTOgyDV0qMe8g",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Тимур Шафиев] [OnlineMasterClass] Коммерческий EDM трек с нуля (2021)",
+    "url": "https://disk.yandex.ru/d/Y4LQf35hIWXGkQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Андрей Жаворонков] [OnlineMasterClass] Создание электронной музыки. Курс #1 (2019)",
+    "url": "https://disk.yandex.ru/d/TWu_M9XxG9mKfQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Андрей Жаворонков] [OnlineMasterClass] Создание электронной музыки. Курс #2 (2019)",
+    "url": [
+      "https://disk.yandex.ru/d/YOcKRbW7KH3-tA",
+      "https://disk.yandex.ru/d/mRo_sqZRwx_tnA"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Алексей Кофанов] Видео-уроки игры на гитаре + Самоучитель «Книга о гитаре» (2008)",
+    "url": "https://disk.yandex.ru/d/sirLO3DtyD3YtA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Udemy] Научитесь играть на гитаре за 20 дней — уроки игры на гитаре для начинающих (2018)",
+    "url": "https://disk.yandex.ru/d/uKvkCiVeocPV0g",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Udemy] Полное руководство по музыке для видеоигр (2021)",
+    "url": "https://disk.yandex.ru/d/BaV4R-tv5JeE6w",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Eli Krantzberg] [Groove3] Session Guitarist ELECTRICS Explained (2021)",
+    "url": "https://disk.yandex.ru/d/0-endUt4yiJmHQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Doug Zangar] [Groove3] Sibelius Updates Explained® (2021)",
+    "url": "https://disk.yandex.ru/d/WNUT8mE-0DcXuQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Steve Stine] [GuitarZoom] Blues Soloing (2021)",
+    "url": [
+      "https://disk.yandex.ru/d/aataHvEra-QV8A",
+      "https://disk.yandex.ru/d/Uy_pl02rMHk2FA"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Graham Ginty] [Sonic Academy] Понимание реверберации (2021)",
+    "url": "https://disk.yandex.ru/d/1OiyU8ZfuyOZBw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Lynda] Синтезатор Sylenth - Курс синтеза аудиопроизводства (2018)",
+    "url": "https://disk.yandex.ru/d/EahIyZ4z21Igvg",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Майкл Поупко] [The Great Courses] Как играть на укулеле (2021)",
+    "url": [
+      "https://disk.yandex.ru/d/0Dr3qMEIPsSIew",
+      "https://disk.yandex.ru/d/4Jav0bezRgiqKQ"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Максим Хожаинов] Мастерская коммерческих треков 5.0. Мастер Progressive Trance (2016)",
+    "url": "https://disk.yandex.ru/d/5uLMia01j3fttw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Олег Ивончик] [MB-КУРСЫ] Пишем DEEP HOUSE (2020)",
+    "url": "https://disk.yandex.ru/d/EZhXvzLxepUQgA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Metallica] [MasterClass] Metallica Teaches Being a Band (2021)",
+    "url": "https://disk.yandex.ru/d/tJfNpLe5zT_5hw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Слава Luminari] [Tramplin] Создание Lo-Fi / Chillhop музыки (2020)",
+    "url": "https://disk.yandex.ru/d/gKOW7oWBRwyzbw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[RusTuts] Профессиональная коррекция вокала с помощью Melodyne (2021)",
+    "url": "https://disk.yandex.ru/d/CLbpJ5FAlrL_6Q",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Владислав Лысенко (Nootro)] [Tramplin] Создание трека в стиле Bass House (2021)",
+    "url": "https://disk.yandex.ru/d/R639zuQSGufliQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александр Долов] Техника игры на фортепиано шаг за шагом (2019)",
+    "url": "https://disk.yandex.ru/d/Nu_tmF7SIzdjzQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александр, Зарина] [Body Music Jam] Базовый курс по ритму и телесной перкуссии (2021)",
+    "url": "https://disk.yandex.ru/d/pf3tIv34WJF1Pw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Tyler Coffin] [Groove3] Arturia ARP2600 V Explained (2021)",
+    "url": "https://disk.yandex.ru/d/rbopiYvMVhd6nA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Danja] [Mix With The Masters] Внутри трека #62 — Justin Timberlake feat. T.I. «My Love» (2021)",
+    "url": "https://disk.yandex.ru/d/TjPHAyNI2Q1AmQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Омар Мехо] [Udemy] Xfer Serum - Beginner Comprehensive Masterclass (2021)",
+    "url": "https://disk.yandex.ru/d/4Fduc46ekb5A-w",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Gully Gang] [FrontRow] Изучите рэп с Gully Gang (2021)",
+    "url": [
+      "https://disk.yandex.ru/d/SD4lqlC8Lgu9_Q",
+      "https://disk.yandex.ru/d/QH7y9B7yLzOF5g"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Tyler Coffin] [Groove3] Arturia Analog Lab V Explained (2021)",
+    "url": "https://disk.yandex.ru/d/wzOJ40nr7wtS7A",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Андрей Жаворонков] [OnlineMasterClass] Курс по созданию Slap House (2021)",
+    "url": "https://disk.yandex.ru/d/MsJmoeuAFrkcfg",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Тоби Мейсон] [Evenant] Mixing Workshop - От основ до финального мастера (2021)",
+    "url": "https://disk.yandex.ru/d/KKm4wfaYTldaiA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Alex Hutchings] [JTC] Идеи на тему блюза (2013)",
+    "url": "https://disk.yandex.ru/d/QrX1cPGQ1S54FA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Михаил Мазунов] Продвижение в Spotify для артистов (2021)",
+    "url": "https://disk.yandex.ru/d/vnb6SQ263X9Flg",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Арам Киракосян] [Muzbiznes] Как услышать компрессию (2017)",
+    "url": "https://disk.yandex.ru/d/ou1IkM8v4Z65UQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Роман Стикс] [OnlineMasterClass] Секреты объёмных миксов. Работа с пространством (2020)",
+    "url": "https://disk.yandex.ru/d/jin7MiAlxOpu0g",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Lost. Act, Wyro] [Tramplin] Создание Minimal House трека (2019)",
+    "url": "https://disk.yandex.ru/d/wLjrl_Mq7rGmgQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Анна Виленская] [Синхронизация] Как понимать музыку (2021)",
+    "url": "https://disk.yandex.ru/d/BXGTzSJyeRESkA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Mr. Frenkie] [Tramplin] Создание трека в стиле Midtempo (2020)",
+    "url": "https://disk.yandex.ru/d/KstQbDkh36LJMw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Chris Lord-Alge] [Mix With The Masters] Deconstructing A Mix #39 — Kurt Diemer «Burn Together» (2021)",
+    "url": "https://disk.yandex.ru/d/Nqjm_BTmr4Pr_w",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Mr. Frenkie] [Tramplin] Модульный синтез (2021)",
+    "url": "https://disk.yandex.ru/d/E8_GH7S_Tw08Bw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Giuseppe Ottaviani] Producer Masterclass (2020)",
+    "url": [
+      "https://disk.yandex.ru/d/hUCDAZaxiwi6QQ",
+      "https://disk.yandex.ru/d/J94oB_frZnTfcQ",
+      "https://disk.yandex.ru/d/wkkyzHxXtKvPqA"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Chernysh] Adobe Audition (2018)",
+    "url": "https://disk.yandex.ru/d/95sp6OIcXKdmFA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Eiro Nareth] Табы: Цой - Спокойная Ночь (2021)",
+    "url": "https://disk.yandex.ru/d/uTJxgGBI3aFEvQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Jaycen Joshua, Timbaland, Dave Pensado] [Mix With The Masters] Production Seminar #2 (2021)",
+    "url": "https://disk.yandex.ru/d/TAdRml_HJuVdxA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[EZmuz] Вырезаем голос/минус из трека за пару минут (2021)",
+    "url": "https://disk.yandex.ru/d/u7txaywRRetGXA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Дон Хуан Beatz] [Beatmaking.guru] Фирменное Сведение и Мастеринг битов (2020)",
+    "url": "https://disk.yandex.ru/d/fPGM4Tl9Jpyx_g",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Vocal Image] Гайд 10 ошибок вокалиста (2021)",
+    "url": "https://disk.yandex.ru/d/Svxnn8PqHDc0pQ?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Zeamoon] [BassGorilla] Psytrance: микширование и мастеринг в Cubase с Zeamoon (2021)",
+    "url": "https://disk.yandex.ru/d/zu2ma4B-_BEpIw?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Riffhard] Downpicking Gym - Продвинутый уровень + Tech Vault (2020)",
+    "url": "https://disk.yandex.ru/d/nfIUbabLF-QSow?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Джо Чиккарелли] [Mix With The Masters] Tracking Drums #1 (2021)",
+    "url": "https://disk.yandex.ru/d/3j05OE-o3vUhnA?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Riffhard] Downpicking Gym - Начальный уровень (2020)",
+    "url": "https://disk.yandex.ru/d/OI6Q4LO3Vn1tBQ?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Riffhard] Разминка (2020)",
+    "url": "https://disk.yandex.ru/d/b_pEeG1owXi_2Q?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Riffhard] Downpicking Gym - Средний уровень (2020)",
+    "url": "https://disk.yandex.ru/d/ktBd2HZk2zxhmQ?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Бренден Лоу] [Jazz Piano School] Jazz Piano School (Курс по фортепиано) (2021)",
+    "url": [
+      "https://disk.yandex.ru/d/u2H9p40h5vUHoQ?w=1",
+      "https://disk.yandex.ru/d/A7LIG3FZZy2KDw?w=1",
+      "https://disk.yandex.ru/d/0LHjw0pV77COFA?w=1",
+      "https://disk.yandex.ru/d/fB5zklCaOJSrmw?w=1"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Артур Орлов] [ProfileSchool] Работа со звуком в iZotope RX 8 Advanced (2021)",
+    "url": "https://disk.yandex.ru/d/Z_zaaVtqlbd7kA?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Дима Билан] Вокальное мастерство и карьера артиста (2020)",
+    "url": "https://disk.yandex.ru/d/e3UhbpGPouW9Zg",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Pianote] Гид по джазовому стилю (2021)",
+    "url": "https://www.mediafire.com/file/flbtelw7g50q0dj",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Габриэль Палачи] [Pianote] Введение в латинский джаз (2021)",
+    "url": "https://www.mediafire.com/file/z2xunf0nlhmizq4",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TheTunes] Работа с пространством (2020)",
+    "url": "https://disk.yandex.ru/d/RnJyj4-jvhtEug?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Владимир Слаква] Ганон. Упражнения «Пианист-виртуоз» (2020)",
+    "url": [
+      "https://disk.yandex.ru/d/WflkmjrAe7-PQA?w=1",
+      "https://disk.yandex.ru/d/zbHqYFE9MaXf9A?w=1",
+      "https://disk.yandex.ru/d/dQXVGsce2aj43Q?w=1"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[TheTunes] Компрессия звука 2.0 (2020)",
+    "url": "https://disk.yandex.ru/d/lBqpTKCaj0tjxw?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Fl-StudioPro] Пошаговое создание Uplifting Trance трека с нуля (2016)",
+    "url": "https://disk.yandex.ru/d/-LuZ8go9NhfTZg?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Иван Юрченко] [IY Beats] Курс по Созданию Музыки 8-ой поток (Этап 0-5) (2021)",
+    "url": [
+      "https://disk.yandex.ru/d/g8tP60HcEfQlLQ?w=1",
+      "https://disk.yandex.ru/d/uhyEVDSepOJ5EQ?w=1",
+      "https://disk.yandex.ru/d/30G5lWo_CBEycw?w=1",
+      "https://disk.yandex.ru/d/bv7jGqf6rlnU4w?w=1"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[ProfileSchool] Обработка звука в Adobe Audition СС (2020)",
+    "url": [
+      "https://disk.yandex.ru/d/3Y1QBjZpw8TRQw?w=1",
+      "https://disk.yandex.ru/d/jL4wucEPeDCKFg?w=1"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Максим Хожаинов] Сведение музыки 2.0 (2018)",
+    "url": [
+      "https://disk.yandex.ru/d/Al3pfWrreuk1JA?w=1",
+      "https://disk.yandex.ru/d/zKHTn5ZnWJNyhw?w=1"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Иван Юрченко] Создание Музыки - 7 поток Авторского курса (2020)",
+    "url": "https://www.mediafire.com/file/uo9ckkzcttqqsyy",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Konsa] Курс по классической гитаре для начинающих (2020)",
+    "url": "https://www.mediafire.com/file/lrczzz2x8ha1ax9",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Анна Комлевская] [Udemy] Высокие ноты легко (2020)",
+    "url": "https://www.mediafire.com/file/184hljo067bktl7",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александр Нилов] [PimaSchool] Укулеле для начинающих (2020)",
+    "url": "https://www.mediafire.com/file/4k26b6lzpx7qkon",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Максим Ярушкин] Перкуссионный фингерстайл + Техника Фингерстайла (2017)",
+    "url": "https://disk.yandex.ru/d/5VXEuwLQpG02Ag",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Павел Уоллен] Музыкальное образование для современных электронных музыкантов (2019)",
+    "url": "https://disk.yandex.ru/d/MEoUBkgqYfEBSQ",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Артём Мироненко] [PlayThis] Набор Профессионала: Изучи гитару, как свои пять пальцев + Бонус (2019)",
+    "url": "https://disk.yandex.ru/d/eU8_jFEI0EPYiA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Марина Маринкевич] Музыкальный маркетинг. Как «поймать волну»? (2015)",
+    "url": "https://cloud.mail.ru/public/i82T/2andzSSk5",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ольга Половинкина] Звучи собой: как поставить красивый голос (2018)",
+    "url": "https://cloud.mail.ru/public/A91N/xp4RGr7ij",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Павел Уоллен] FL STUDIO 12 Высший пилотаж (2017)",
+    "url": "https://drive.google.com/drive/folders/1KOqD8SmUb49U70jYImPBhJBSm4W1543v",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Виктория Юдина] Гитара для каждого (2014)",
+    "url": "https://www.mediafire.com/file/o05ob7mxhse8w9z",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Виктор Зинчук] Видеошкола игры на гитаре. Мастер - класс! (2004)",
+    "url": "https://www.mediafire.com/file/eoyhwj9u9e4g3pc",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Роман Конограй] Гитара с нуля. Уроки игры на гитаре (2015)",
+    "url": "https://www.mediafire.com/file/1v74s8nxe6j6di8",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Fl-StudioPro] Пошaговое сoздание Big Room House трeкoв",
+    "url": "https://disk.yandex.ru/d/iRdmpMsV5MkFWQ?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Павел Колесников] Быстрое обучение игре на гитаре (2014)",
+    "url": "https://www.mediafire.com/file/bmjh9yzzlefn3ms",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Л. Мохель, О. Зимина] Самоучитель игры на фортепиано ч.1",
+    "url": "https://cloud.mail.ru/public/Eoy2/rcQPByUBP",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Кристина Агилера] Уроки вокала от Кристины Агилеры (Русская озвучка) (2016) (Пароль: A$b783@PjGDA)",
+    "url": "https://cloud.mail.ru/public/2hBF/3f3xu96as",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Денис Кульбацкий] Обучающий видеокурс создание музыки в FL Studio с нуля (2012)",
+    "url": "https://www.mediafire.com/file/3y0jd1zy53atkvu",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Артур Орлов] Запись и обработка голоса в домашних условиях (2016)",
+    "url": "https://disk.yandex.ru/d/C6YgqvHjYEAoKw?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Василий Кашеваров, Вера Фокс] Постановка Вокального Голоса с Нуля (2014)",
+    "url": "https://cloud.mail.ru/public/HpYA/KkSuHjFqW",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[zwook] Музыка без знания нот",
+    "url": "https://disk.yandex.ru/d/bI10pvr8l-1sBw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Денис Шевченко] [Первый лад] Гитара для начинающих",
+    "url": [
+      "https://www.mediafire.com/file/c69ty4qfm13x1md",
+      "https://www.mediafire.com/file/im5zq95yytrbuoz"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Ирина Гулынина] Учимся петь как звёзды",
+    "url": "https://disk.yandex.ru/d/gGd96q84o2lJOA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Павел Уоллен] Как писать цепляющие прогрессии аккордов и заразительные мелодии в электронной музыке",
+    "url": "https://disk.yandex.ru/d/2e4Wo_T32ACH0g",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Александр Долов] Гитара Это Просто (2015)",
+    "url": [
+      "https://www.mediafire.com/file/hz5xqw4afbv1zds",
+      "https://www.mediafire.com/file/aqt9npe8idct4lg"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Роман Ерин] Проект «ГИТАРНАЯ РЕВОЛЮЦИЯ» (Полный пакет)",
+    "url": "https://www.mediafire.com/file/nld30agqcgjeskh",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Дмитрий Серегин] Caмoyчитeль игpы нa cинтeзaтope - 3. Paзвитиe cлyxa",
+    "url": "https://disk.yandex.ru/d/AUSgGb_-0Cq4wA",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[zwook] Ableton master - просто начни создавать свою музыку",
+    "url": "https://disk.yandex.ru/d/0CJwIhwKJGPCSw",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Секира prod.] Успешный битмейкер",
+    "url": "https://disk.yandex.ru/d/Kt0OPDEb1-DeTg?w=1",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Виктория Юдина] 3 в 1 Уроки игры на гитаре (2013)",
+    "url": [
+      "https://www.mediafire.com/file/lome0iee4sty2ro",
+      "https://www.mediafire.com/file/egbv9f16wyd3vlm"
+    ],
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Д. Чуфаров] Современная гармония в музыке",
+    "url": "https://disk.yandex.ru/d/BdNSClQ7c6cjD",
+    "cloud": "Облако",
+    "category": "Музыка"
+  },
+  {
+    "title": "[Елена Жукасова] Блог с ChatGPT: цифровые продукты и автоматизация (2026)",
+    "url": "https://cloud.mail.ru/public/5G9G/SjcdrgqRc",
     "cloud": "Облако",
     "category": "Нейросети"
   },
   {
-    "title": "[Роман Синицын] Suno 6 Мастер хитов (2026)",
-    "url": "https://cloud.mail.ru/public/2B8o/Wxqj7vgE1",
+    "title": "[Андрей Шкиль] [Вольница] Neuromancer 2. Обучение работе с нейросетями (декабрь 2025 - июль 2026)",
+    "url": "https://cloud.mail.ru/public/yS4q/XdywpJQyB",
     "cloud": "Облако",
     "category": "Нейросети"
   },
   {
-    "title": "[Артемий Миллер] Полная схема по вайб‑кодингу. Говоришь - агенты строят (2026)",
-    "url": "https://cloud.mail.ru/public/kbBb/xMNz5cwrS",
+    "title": "[Юрий Ключевский] Мастер-класс по SDD разработке на PHP с AI агентами. 6 поток (2026)",
+    "url": "https://cloud.mail.ru/public/ZFqE/EwaTJ54jP",
     "cloud": "Облако",
     "category": "Нейросети"
   },
   {
-    "title": "[Arnold Oberleiter] [Udemy] Полный курс Codex: программирование с использованием ChatGPT, Dots и ИИ агентов (2026)",
-    "url": "https://cloud.mail.ru/public/rvKE/XWy23Ymkr",
+    "title": "[Зуши Плетнев] [ЗушИИ] Пошаговый мастер-класс по созданию ассистентов и агентов (2026)",
+    "url": "https://cloud.mail.ru/public/gSt9/Knrg9zEjj",
     "cloud": "Облако",
     "category": "Нейросети"
   },
   {
-    "title": "[Д-р Амар Масуд] [Udemy] DeepSeek Harness: создавайте AI-агентов для программирования с помощью бесплатных моделей (2026)",
-    "url": "https://cloud.mail.ru/public/zeD8/K6SWrFpSj",
+    "title": "[Сергей Нейрограф] [Neyrograph] Искусственный интеллект для творчества и заработка. Тариф AI Режиссер. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/pxcD/65hRCrAox",
     "cloud": "Облако",
     "category": "Нейросети"
   },
   {
-    "title": "[Валерия Голова] Как создавать анимационные сериалы в нейросетях? (2026)",
-    "url": "https://cloud.mail.ru/public/eSoq/pjEaVa6n7",
+    "title": "[Артур Хорошев] [Ковчег] Make.com: автоматизация, промпт-инжиниринг, нейросети. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/ndbU/z6Tq7ZWUw",
     "cloud": "Облако",
     "category": "Нейросети"
   },
   {
-    "title": "[Тимур Сагитов] [$ sudo teach IT] Деплой на VPS: сервер, домен, nginx, HTTPS и Docker для своего проекта (2026)",
-    "url": "https://cloud.mail.ru/public/dvL3/3UF8KFwp2",
+    "title": "[Артём Дубровец] Денежный агент (2026)",
+    "url": "https://cloud.mail.ru/public/P7VE/eZgoN7pyS",
+    "cloud": "Облако",
+    "category": "Нейросети"
+  },
+  {
+    "title": "[Вячеслав Малых] Вайб котики (Сентябрь 2026)",
+    "url": "https://cloud.mail.ru/public/wip9/38tNoEg73",
+    "cloud": "Облако",
+    "category": "Нейросети"
+  },
+  {
+    "title": "[Игорь Зуевич] Сообщество умных ИИ помощников. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/FZ7p/V2HLMjCVg",
+    "cloud": "Облако",
+    "category": "Нейросети"
+  },
+  {
+    "title": "[ap.AIBasis] Нейроконцентрат. Большое AI-обновление (2026)",
+    "url": "https://cloud.mail.ru/public/jSxf/tQ628eqbW",
+    "cloud": "Облако",
+    "category": "Нейросети"
+  },
+  {
+    "title": "[Роман Синицын] [Producer.Guru] Реанимация нейро-трека и чистый вокал (2026)",
+    "url": "https://cloud.mail.ru/public/Qqfg/tG9kBfcDb",
+    "cloud": "Облако",
+    "category": "Нейросети"
+  },
+  {
+    "title": "[Claude Мастер] Claude мастер. Тариф Я Сам (2026)",
+    "url": "https://cloud.mail.ru/public/8yqt/VDJvVVh9y",
+    "cloud": "Облако",
+    "category": "Нейросети"
+  },
+  {
+    "title": "[Олег Филиппов] Продвинутый вайбкодинг на 1С (Обновлен 03.11. 2026)",
+    "url": "https://cloud.mail.ru/public/ueHc/CTsSLXoM8",
+    "cloud": "Облако",
+    "category": "Нейросети"
+  },
+  {
+    "title": "[Евгений Борисов] AI Harness. Построение агентных систем: как надо, а не как все (2026)",
+    "url": "https://cloud.mail.ru/public/VQsz/24487r6ng",
+    "cloud": "Облако",
+    "category": "Нейросети"
+  },
+  {
+    "title": "[Женечка Александрова] Королева свиданий (2023)",
+    "url": "https://cloud.mail.ru/public/8rrb/hDdRZ4ZgK",
+    "cloud": "Облако",
+    "category": "Пикап, искусство соблазнения"
+  },
+  {
+    "title": "[Владимир Осипов] Сила Воли и Намерение: две силы, управляющие жизнью. Тариф Стандарт (2026)",
+    "url": "https://cloud.mail.ru/public/Wc7n/32khNgYKt",
+    "cloud": "Облако",
+    "category": "Пикап, искусство соблазнения"
+  },
+  {
+    "title": "[Илья Перминов] [Stepik] FastAPI для начинающих (С обновлением 2026)",
+    "url": "https://cloud.mail.ru/public/ALdh/avu3P88Ap",
     "cloud": "Облако",
     "category": "Программирование и администрирование"
   },
   {
-    "title": "[fireship] Курс VS Code Magic Tricks (2021)",
-    "url": "https://cloud.mail.ru/public/zurc/2jmd7CPBD",
-    "cloud": "Облако",
-    "category": "Программирование и администрирование"
-  },
-  {
-    "title": "[Дмитрий Скоромнов] Основы системного администрирования",
-    "url": "https://cloud.mail.ru/public/8khk/BWPogPbVN",
-    "cloud": "Облако",
-    "category": "Программирование и администрирование"
-  },
-  {
-    "title": "[Александр Поваляев, Сергей Хабаров, Серёжа Рис] [AI mindset] АI mindset LAB W26. Тариф Advanced (2026)",
-    "url": "https://cloud.mail.ru/public/wBkR/Qi7sULPeb",
-    "cloud": "Облако",
-    "category": "Нейросети"
-  },
-  {
-    "title": "[Андрей Бибиков] Storyteller (2026)",
-    "url": "https://cloud.mail.ru/public/84mD/nUGWwetoK",
+    "title": "[Алексей Арестович] [Apeiron] Как найти свой главный талант? Занятие 5 (2026)",
+    "url": "https://cloud.mail.ru/public/DfCV/FabA9dFvZ",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Леонид Тальпис] Клуб ВсеЛенской терапии 2.0. Состояния на пути к большему (Ноябрь 2026)",
-    "url": "https://cloud.mail.ru/public/vUEX/gRA6i8UjJ",
+    "title": "[Всеволод Зеленин] Стратегии быстрого обучения (2023)",
+    "url": "https://cloud.mail.ru/public/4zBN/swaS7PJMC",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Алексей Арестович] [Apeiron] Разбор книг Кира Булычева. Разбор книги «Посёлок» (2026)",
-    "url": "https://cloud.mail.ru/public/vBZj/yKjpZSDgT",
+    "title": "[Олеся Ефимова] Стоп, тревога! (2026)",
+    "url": "https://cloud.mail.ru/public/cMsa/gHqwDVQU8",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Наталья Жукова] Про здоровые отношения (2026)",
-    "url": "https://cloud.mail.ru/public/D543/QynhCPCsw",
+    "title": "[Нэнси Мак-Вильямc] Спектр безумия: многомерный подход к психозу и его применение в клинической практике (2026)",
+    "url": "https://cloud.mail.ru/public/cbhH/6qqhUuTr7",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Дмитрий Богданов] Клуб Богданова (Ноябрь 2026)",
-    "url": "https://cloud.mail.ru/public/e97d/k376yBXry",
+    "title": "[Оксана Миропольская] [EduNote] Пограничная пара: любовь на грани близости и разрушения (2026)",
+    "url": "https://cloud.mail.ru/public/otxg/EUpSVoNGp",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Алексей Арестович] [Apeiron] Как мыслить самостоятельно? Занятие 6 (2026)",
-    "url": "https://cloud.mail.ru/public/UBmA/WAEv3ciUm",
+    "title": "[Евгения Шульман] [EduNote] Клиент после насилия: как помочь, а не ретравмировать (2026)",
+    "url": "https://cloud.mail.ru/public/YeSt/ivAvEYbjq",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[EduNote] Круглый стол. Частная практика сегодня: вызовы, трудности, решения (2026)",
-    "url": "https://cloud.mail.ru/public/5UHg/dRCkEKEVn",
+    "title": "[Алан Харриот, Джоди Харриот] Квантовое Прикосновение: Трансформация ядра (Часть 4 из 7)",
+    "url": "https://cloud.mail.ru/public/3WVS/hHuj2cSaX",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Елена Кучерявенко] Черные дыры в процессах (2026)",
-    "url": "https://cloud.mail.ru/public/pKFp/hETiEeWqA",
+    "title": "[Ричард Доттс] Запретные секреты проявления. Книга 2",
+    "url": "https://cloud.mail.ru/public/qUm3/JeBDF6HoA",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Луиза Гофман] Ты можешь больше (2023)",
-    "url": "https://cloud.mail.ru/public/NzYR/pngLUCVib",
+    "title": "[Никита Чернов] [Hungrie School] Работа с компенсаторным поведением в когнитивно-поведенческой терапии РПП (2026)",
+    "url": "https://cloud.mail.ru/public/LMYx/34ZRTZrGx",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Мария Бразговская] Мост. Клубная программа. Влюбись в себя. Ноябрь (2026)",
-    "url": "https://cloud.mail.ru/public/JxEj/tEXo8E4up",
+    "title": "[Полина Гавердовская, Евгения Которова] ПИШИ.PRO вебинар для не пишущих психологов (2026)",
+    "url": "https://cloud.mail.ru/public/SK7q/2ELXFaR57",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Светлана Патрушева] Письма счастья самому себе. Текстотерапия (2026)",
-    "url": "https://cloud.mail.ru/public/MMJ1/6AFqdvAhA",
+    "title": "[Дмитрий Богданов] [NoCredo] Сознательное взросление. Тариф Премиум (2026)",
+    "url": "https://cloud.mail.ru/public/Kmpe/joBuVdcD3",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Дарья Гинзбург] [Мама-терапия] Ревность и измена (2026)",
-    "url": "https://cloud.mail.ru/public/Md6t/xExTqkPU5",
+    "title": "[Роберт Миллер] ОКР в ImTT. Терапия трансформацией образа (2026)",
+    "url": "https://cloud.mail.ru/public/gomH/MPL2D2tMB",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Артем Монастырный] Школа Жесткой риторики. Тариф Фундамент (2026)",
-    "url": "https://cloud.mail.ru/public/zTKe/dMGK9BjSh",
+    "title": "[Дарья Гинзбург] [Мама-терапия] Меня бесит мой ребёнок (2026)",
+    "url": "https://cloud.mail.ru/public/YPvh/yGHBkEw4N",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Марта Николаева-Гарина] Разгрузочная ночь: спать, чтобы худеть + Липолитический будильник: есть без риска располнеть (2025)",
-    "url": "https://cloud.mail.ru/public/Djx7/B88FAA1BE",
+    "title": "[Артем Тен] Научитесь возвращать себе спокойствие за 3–5 минут (2026)",
+    "url": "https://cloud.mail.ru/public/Cb6P/XAgndKA2p",
     "cloud": "Облако",
     "category": "Психология"
   },
   {
-    "title": "[Алекс Ястребов] Научитесь путешествовать выгоднее в 2-5 раз (2026)",
-    "url": "https://cloud.mail.ru/public/qQWs/mH6aUXcoJ",
+    "title": "[Алексей Арестович] [Apeiron] Как принимать то, чего нельзя изменить? (2026)",
+    "url": "https://cloud.mail.ru/public/4kR5/hBb4DJdgg",
+    "cloud": "Облако",
+    "category": "Психология"
+  },
+  {
+    "title": "[Максим Жданов] [EduNote] Старое доброе ультранасилие: истоки садомазохизма (2026)",
+    "url": "https://cloud.mail.ru/public/ESNU/c8ZBPr6JV",
+    "cloud": "Облако",
+    "category": "Психология"
+  },
+  {
+    "title": "[Кристина Макарова] [EduNote] Молчание громче крика: клиника невысказанного (2026)",
+    "url": "https://cloud.mail.ru/public/cJc5/hFBHyBXc6",
+    "cloud": "Облако",
+    "category": "Психология"
+  },
+  {
+    "title": "[Елена Кучерявенко] Как быстро восстановить силы, внимание, память и мотивацию (2026)",
+    "url": "https://cloud.mail.ru/public/LFpB/6FVvPjNFo",
+    "cloud": "Облако",
+    "category": "Психология"
+  },
+  {
+    "title": "[Анна Чернигова] Ловушки подсознания (2026)",
+    "url": "https://cloud.mail.ru/public/oWrN/VPPhSteUb",
+    "cloud": "Облако",
+    "category": "Психология"
+  },
+  {
+    "title": "[Полина Коротчикова] [Level One] Удивительная Индия: Мифы и факты (2026)",
+    "url": "https://cloud.mail.ru/public/dmt2/PXGNKBWy1",
     "cloud": "Облако",
     "category": "Путешествия"
   },
   {
-    "title": "[Артем Сенаторов] Белая комната (Ноябрь 2026 и ранее)",
-    "url": "https://cloud.mail.ru/public/mENZ/ghtXbM3df",
+    "title": "[travelAsk] Самый актуальный гайд по Еревану осень-зима 2026/2027 (2026)",
+    "url": "https://cloud.mail.ru/public/Rkc5/Zw7sMK6tq",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по Чили (2026)",
+    "url": "https://cloud.mail.ru/public/8Me9/yFAAhZiXa",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[travelAsk] Самый актуальный гайд по Бали 2026 (2026)",
+    "url": "https://cloud.mail.ru/public/WYZP/N4GoGr78y",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[travelAsk] Самый актуальный гайд по Дагестану весна-лето 2026 (2026)",
+    "url": "https://cloud.mail.ru/public/BG84/GTvrfzvkL",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по Тбилиси от Ильи Варламова (2026)",
+    "url": "https://cloud.mail.ru/public/zooG/sgRqjTA2S",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Natusenchik] Лети отсюда. Гайд для путешественников (2026)",
+    "url": "https://cloud.mail.ru/public/yC6N/ZjfohPEwS",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel inspirator] Фотопрогулки по Москве: маршрут вдоль Москвы-реки (2025)",
+    "url": "https://cloud.mail.ru/public/DxP4/71RbFZoo1",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Аня Клюева] Как объехать 50+ стран и не разориться (2024)",
+    "url": "https://cloud.mail.ru/public/rqTn/NDiu74H88",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по Буэнос-Айресу (2025)",
+    "url": "https://cloud.mail.ru/public/tgcF/SH7pSjYas",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по Парижу (2025)",
+    "url": "https://cloud.mail.ru/public/ftkm/Y3MPRoigY",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Тата Гатаян] [TutorPlace] Как спланировать отпуск (2025)",
+    "url": "https://cloud.mail.ru/public/VmbV/fxDkLowzE",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Марина Зацепина, Надежда Прокина, Наталья Клименок] Большой курс по Авиакомпаниям (2025)",
+    "url": "https://cloud.mail.ru/public/daKe/RDrXsvHpr",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[galina.blogsemeyka] Азбука Аланьи от А до Я (2020)",
+    "url": "https://cloud.mail.ru/public/Kmhx/QNCayEDoj",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по Пхукету (2025)",
+    "url": "https://cloud.mail.ru/public/V7dt/8S57VJn3V",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по Ташкенту (2025)",
+    "url": "https://cloud.mail.ru/public/jD7y/z2WwpzFoD",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Лучшие кофейни мира (2025)",
+    "url": "https://cloud.mail.ru/public/XfEC/cerVhPH9J",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по городу Барселона (2025)",
+    "url": "https://cloud.mail.ru/public/vTVR/a5PRUTNC7",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по городу Флоренция (2025)",
+    "url": "https://cloud.mail.ru/public/sfmH/ABKU336c5",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по городу Сеул (2025)",
+    "url": "https://cloud.mail.ru/public/hKdo/Me1yS8aUR",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по Исландии (2025)",
+    "url": "https://cloud.mail.ru/public/RXzG/RTEcWTG1t",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по Сингапуру (2025)",
+    "url": "https://cloud.mail.ru/public/5xHK/gRMMeAtHY",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по городу Токио и Японии (2025)",
+    "url": "https://cloud.mail.ru/public/AXRp/VsPtDXkJx",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Илья Варламов] Путеводитель по городу Стамбул (2025)",
+    "url": "https://cloud.mail.ru/public/24nH/encfYMuwE",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Прямая речь] 5000 километров вдоль Тихого океана. Как отправиться в путешествие по Дальнему Востоку (2024)",
+    "url": "https://cloud.mail.ru/public/xbP7/QRCXJ26aN",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Magisteria] Путешествие в Бхарат. Этнография Индии (2024)",
+    "url": "https://www.mediafire.com/file/90bdkymftp64ybw",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Welcomeworld] Выгодное использование сервисов в путешествии (2024)",
+    "url": "https://www.mediafire.com/file/e5d9bev1az0q9rt",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[shotka.travel] Открываем Санкт-петербур (2023)",
+    "url": "https://cloud.mail.ru/public/stWy/XWJxo1b5v",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Виктория Воскресенская] Роза Хутор (2021)",
+    "url": "https://cloud.mail.ru/public/ZNbG/SeXqVctDe",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Виктория Воскресенская] Нью-Йорк в Москве и другие города (2021)",
+    "url": "https://cloud.mail.ru/public/AneX/YRhTSi1YU",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Виктория Воскресенская] Нижний Новгород (2022)",
+    "url": "https://cloud.mail.ru/public/PAnn/CmhjFD5Qe",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Горнолыжные курорты (2022)",
+    "url": "https://cloud.mail.ru/public/E8Ct/NhrZnZe5k",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] СПА-отели. Часть 1 (2021)",
+    "url": "https://cloud.mail.ru/public/2na8/qqUQiqAQo",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Юрий Федоров] Новые способы поиска и бронирование отелей (2024)",
+    "url": "https://cloud.mail.ru/public/PPb9/A9Xhkm6sd",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[turclubpik] Териберка в поисках северного сияния (2023)",
+    "url": "https://cloud.mail.ru/public/mVZV/REcY498cN",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[miladyfairy] Стамбул лучшие фотолокации (2023)",
+    "url": "https://cloud.mail.ru/public/RMad/6tcTzcGXa",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[elena_yavorskaya] Места, которые нужно увидеть, пока они не исчезли (2023)",
+    "url": "https://cloud.mail.ru/public/jZZH/9TMmX5VJZ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel inspirator] Необычный вечер в Москве 18+ (2022)",
+    "url": "https://cloud.mail.ru/public/bTEP/ep2AUqLHz",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Григорий Кубатьян] Travel-журналистика. Путешествуйте и зарабатывайте (2018)",
+    "url": "https://cloud.mail.ru/public/GRQK/USaaauHPK",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[secret-guide] Secret guide Остоженка-Пречистенка (2023)",
+    "url": "https://cloud.mail.ru/public/RjMN/5AQZb6Jku",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[secret_guide] Secret guide замоскворечье (2023)",
+    "url": "https://cloud.mail.ru/public/iFV6/K3oUKyrze",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[thegreatcourses] Великие туры: экскурсия по Древнему Египту (2022)",
+    "url": "https://cloud.mail.ru/public/6hMe/Mi8GvJBm9",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[TravelAsk] Анталия топ-30 мест для твоего незабываемого отдыха (2022)",
+    "url": "https://cloud.mail.ru/public/2aoe/xJ6vaKnQG",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[olesya.mystory] Пособие по путешествиям (2022)",
+    "url": "https://cloud.mail.ru/public/pxeL/vscrerQ8H",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[shotka.travel] Лучшие гостиницы россии (2022)",
+    "url": "https://cloud.mail.ru/public/hQHC/oxJ1Rt9kc",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[yanachesn] Бали Путеводитель (2022)",
+    "url": "https://cloud.mail.ru/public/sfe1/oBKvogB3h",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Мы с тобой терапевтический гайд (2022)",
+    "url": "https://cloud.mail.ru/public/NkRh/vmrMewtW5",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Ереван и окрестности (2022)",
+    "url": "https://cloud.mail.ru/public/C4G2/jtNNygz87",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[miladyfairy] Стамбул лучшие фотографии (2022)",
+    "url": "https://cloud.mail.ru/public/1n5A/JRqbhZAu7",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[salt.restaurant.msk] Вкусный гайд (2022)",
+    "url": "https://disk.yandex.ru/d/kh8Ce07ipaJyag",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Релокация в Турцию (2022)",
+    "url": "https://disk.yandex.ru/d/mU5-Ziij63bN5Q",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[miladyfairy] Великолепный век прогулка по местам сериала в Стамбуле (2022)",
+    "url": "https://disk.yandex.ru/d/0vTG3YQn9AsfKw",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[victor_kno2] Маршрут сулейманский (2022)",
+    "url": "https://disk.yandex.ru/d/aRCM1MCiYVUBaw",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[victor_kno2] Маршрут романтический (2022)",
+    "url": "https://disk.yandex.ru/d/nXC1eWnyCaVZjg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Необычный вечер 18+ (2022)",
+    "url": "https://disk.yandex.ru/d/2TkiwthaXHNT_Q",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[victor_kno2] Маршрут галатский (2022)",
+    "url": "https://disk.yandex.ru/d/7qCvuLJzrzwONg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[victor_kno2] Маршрут босфорский (2022)",
+    "url": "https://disk.yandex.ru/d/XX2fxAKjmf70-A",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Чехов и его друзья поездки всей семьей со школьниками (2022)",
+    "url": "https://disk.yandex.ru/d/o5iDgq_s_DRKBQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[victor_kno2] Маршрут азиатский (2022)",
+    "url": "https://disk.yandex.ru/d/P4xqlT6bL6EPRQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[debri.guide] Териберка (2022)",
+    "url": "https://disk.yandex.ru/d/1VsJpL-BT770Sg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Москва с друзьями (2022)",
+    "url": "https://disk.yandex.ru/d/_88pppM8s91n5g",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[dariasotnikova] Музеи Санкт-Петербурга путеводитель (2022)",
+    "url": "https://disk.yandex.ru/d/FXshQ1SgubjVOA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Москва архитектурная (2022)",
+    "url": "https://disk.yandex.ru/d/vMuTO3IiFkjpjg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Щука] Гид по Тбилиси (2022)",
+    "url": "https://disk.yandex.ru/d/RBc_8vN644DNUQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] С детьми из москвы (2022)",
+    "url": "https://disk.yandex.ru/d/ndTLh20FHGa4Qg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Почувствуй себя звездой (2022)",
+    "url": "https://disk.yandex.ru/d/ljgoulRZRXx-kw",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Культура и промыслы (2022)",
+    "url": "https://disk.yandex.ru/d/Jz5KVsNGJEqVyg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Тбилиси (2022)",
+    "url": "https://disk.yandex.ru/d/k8Ue4-kUCEMLPQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Кафе, Бары, Рестораны (2022)",
+    "url": "https://disk.yandex.ru/d/YF0AlcNKGfLfGg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] 6 выходных из Петербурга (2022)",
+    "url": "https://disk.yandex.ru/d/PZ5FOWDOX1Y8WA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[levshinaa_] Saint-petersburg & karelia (Питер & Карелия) (2022)",
+    "url": "https://disk.yandex.ru/d/cXTxMVEm7j4c-w",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] 12 прогулок по москве (2022)",
+    "url": "https://disk.yandex.ru/d/Chzn_d-UBCZw7A",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] 15 поездок из москвы (2022)",
+    "url": "https://disk.yandex.ru/d/6TPKlmHHltPGnQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Урал Пермский край (2022)",
+    "url": "https://disk.yandex.ru/d/-4e85p1oc5Kcfg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Териберка Кольский полуостров (2022)",
+    "url": "https://disk.yandex.ru/d/1jRifIgbovSEhA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Спа-отели часть 2 (2022)",
+    "url": "https://disk.yandex.ru/d/awS7hft8UWC8PQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[arsenmexico] 5 лучших пляжей Дубая (2022)",
+    "url": "https://disk.yandex.ru/d/LAeS9QwQcSIMCQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Москва для одного (2022)",
+    "url": "https://disk.yandex.ru/d/j4B6ynXVmgO-Xg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] 33 вопроса для вечера с семьей (2022)",
+    "url": "https://disk.yandex.ru/d/EGmhlmTAY0xAdg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Артур Шек] Глобус на пальце (2022)",
+    "url": "https://disk.yandex.ru/d/clN-0xlJVam3_w",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[debri.guide] Хибины Необычная зима & горные лыжи (2022)",
+    "url": "https://disk.yandex.ru/d/Ar5-030koAskvQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Дарья Сотникова] Путеводитель по музеям Как найти свой любимый музей (2022)",
+    "url": "https://disk.yandex.ru/d/8D_AO-I3dhOiPQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Дарья Сотникова] Петербург, я люблю тебя! (2022)",
+    "url": "https://disk.yandex.ru/d/8QUS163GJF46TQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[kate_bidva] Круглосуточный гайд по сочи от местных (2022)",
+    "url": "https://disk.yandex.ru/d/_jiIfHlrK-htpA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Геленджик бегом в горы (2022)",
+    "url": "https://disk.yandex.ru/d/qcS9fD5eMcn_nw",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[bonditoo] Позволь себе увидеть сочи (2022)",
+    "url": "https://disk.yandex.ru/d/RgHxghiCQhiNqw",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Стамбул (2022)",
+    "url": "https://disk.yandex.ru/d/Uxwxot7I2H6F_A",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[debri.guide] Красная Поляна (2022)",
+    "url": "https://disk.yandex.ru/d/W63q3863kl4SDw",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Катя Бидва] Гайд по красной поляне (2022)",
+    "url": "https://disk.yandex.ru/d/tuUghz7zAgvuKQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[shotka.travel] Время открывать Россию (2022)",
+    "url": "https://disk.yandex.ru/d/So6x-4UNQGTq9g",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[shotka.travel] Трать с умом = летай бесплатно (2021)",
+    "url": "https://disk.yandex.ru/d/GWthL603OHl6vA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Зима в москве кино и трамваи (2021)",
+    "url": "https://disk.yandex.ru/d/NtVy14Fc83XjFg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[rii__blog] Travelgolik (2021)",
+    "url": "https://disk.yandex.ru/d/9yVvioZkAP1KTQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Юлия Новосад] Гайд по путешествиям с маленьким ребенком (2021)",
+    "url": "https://disk.yandex.ru/d/0BwlGpVPbcZaAg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Санкт Петербург (2021)",
+    "url": "https://disk.yandex.ru/d/ToIqyL2Oe2lLCQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Полина Токмачева, Виктория Васильева] [Синхронизация] Гид по городам мира (2021)",
+    "url": "https://disk.yandex.ru/d/y9DIhDke0_aThw",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Лидия Давыдова] Замуж за итальянца. Тоскана, еда и гороскопы (2021)",
+    "url": "https://disk.yandex.ru/d/1NjOiHhRWZ7riA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Стелла Минтту] Все о переезде в Финляндию (2021)",
+    "url": "https://disk.yandex.ru/d/56t-MYbJEnkjYQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Большой путеводитель по Сочи (2021)",
+    "url": "https://disk.yandex.ru/d/lkJekXM0EYTn8w",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Кавказские минеральные воды (2021)",
+    "url": "https://disk.yandex.ru/d/KxOqC7uXboyrVA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Howtotravel] Выходные в подмосковье (2021)",
+    "url": "https://disk.yandex.ru/d/V-Nr5D8DnpE-FQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Подмосковье Дизайн-города (2021)",
+    "url": "https://disk.yandex.ru/d/TmjdnU0p5K-CPQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Необычные отели Юг Москвы (2021)",
+    "url": "https://disk.yandex.ru/d/z_y6Id_HVdk4jA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Необычные отели Север и Запад от Москвы (2021)",
+    "url": "https://disk.yandex.ru/d/W_jjmPN_dl9rtw",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travel Inspirator] Москва для гедониста (2021)",
+    "url": "https://disk.yandex.ru/d/EyTSdToEviRpjA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Sochi Travel Club] Гастрономический Сочи (2021)",
+    "url": "https://disk.yandex.ru/d/AN9s29UDMs55RQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[sochi_travel_club] Лето в горах (2021)",
+    "url": "https://disk.yandex.ru/d/bzGuAg7pmE5vkA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travelinspirator] Крымские винодельни (2021)",
+    "url": "https://disk.yandex.ru/d/xnOqA1nvUYxXIQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[lika_luk] [Jane] Как поступить и переехать в США (2021)",
+    "url": "https://disk.yandex.ru/d/Zu35FUNFjBjXVQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Travininspirator] Пособие «Сочи» (2020)",
+    "url": "https://disk.yandex.ru/d/qNGo0MW7DqW9iw?w=1",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Валерия Семёнова] Вебинар-гид «Я хочу на Бали!» (2019)",
+    "url": "https://disk.yandex.ru/d/KLMWEjWJhkAtVA",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Алекс Павленко] Иммигрируйте в Канаду и начните зарабатывать $70000 в год (2018)",
+    "url": "https://disk.yandex.ru/d/7Xy0CmaAKEmEKQ?w=1",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Анастасия Костоянская] Отдых вашей мечты (2015)",
+    "url": "https://disk.yandex.ru/d/7PtW1ImI3Uh2Dh",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "7 бесплатных способов иммиграции в Европу",
+    "url": "https://disk.yandex.ru/d/-oD_KAt3SRoI6Q",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "Иммиграция в Евросоюз",
+    "url": "https://disk.yandex.ru/d/vp5tqIOwsFI1fQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Максим Шаинский] Путешествие по Крыму (2015)",
+    "url": "https://disk.yandex.ru/d/WOd512Fuo7-vOQ",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "Сборник книг Survive 2014. Выжить любой ценой",
+    "url": "https://disk.yandex.ru/d/g2tlzMX_C5mDNg",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "Основы туристического бизнеса + Работа с возражениями",
+    "url": "https://www.mediafire.com/file/n6cuxoiypjptb84",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Филипп Богачев] Самостоятельные путешествия в Гонконге",
+    "url": "https://disk.yandex.ru/d/wC1kkg8S_CM60w?w=1",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Кристина Эндлесс] Как посетить 15 популярных стран за копейки",
+    "url": "https://www.mediafire.com/file/bzyvlk1l9dkqu7t",
+    "cloud": "Облако",
+    "category": "Путешествия"
+  },
+  {
+    "title": "[Всеволод Зеленин] Кинокоучинг «Дьявол носит Prada» (2024)",
+    "url": "https://cloud.mail.ru/public/X5hc/YrjXcrjcj",
     "cloud": "Облако",
     "category": "Развитие и познание себя"
   },
   {
-    "title": "[Олег Макаренко, Кримсональтер] Клуб Зеленой Свиньи. Тариф Клубная карточка (28.10.2026-01.12.2026)",
-    "url": "https://cloud.mail.ru/public/3PGQ/uH2F9YfrK",
+    "title": "[Всеволод Зеленин] Кинокоучинг «Доктор Стрэндж» (2026)",
+    "url": "https://cloud.mail.ru/public/zFjs/aQdtVWzb3",
+    "cloud": "Облако",
+    "category": "Развитие и познание себя"
+  },
+  {
+    "title": "[Влад Петренко] Место силы (2026)",
+    "url": "https://cloud.mail.ru/public/2csz/VHYnwXkTn",
+    "cloud": "Облако",
+    "category": "Развитие и познание себя"
+  },
+  {
+    "title": "[Виктор Мараховский] Подписка на тексты Виктора Мараховского (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/ASHt/u4jUrdg4N",
     "cloud": "Облако",
     "category": "Разное"
   },
   {
-    "title": "[Виктория Тресницкая] [Студия Лёгкость] 4 основных узла обработки брюк, которые помогут в пошиве брюк. Тариф Без обратной связи (2026)",
-    "url": "https://cloud.mail.ru/public/vLrX/ikT1SKyGr",
+    "title": "[Лука Ебков] Подписка на контент (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/gzw2/v58Zamgsv",
+    "cloud": "Облако",
+    "category": "Разное"
+  },
+  {
+    "title": "[Кримсон Альтер, Виктор Мараховский] Средство немассовой информации СНМИ (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/ZUuG/WYnpsSwgg",
+    "cloud": "Облако",
+    "category": "Разное"
+  },
+  {
+    "title": "[Алексей Шадрин] История искусства в творческой практике (2023)",
+    "url": "https://cloud.mail.ru/public/FhAc/jCc6W5Mjx",
+    "cloud": "Облако",
+    "category": "Разное"
+  },
+  {
+    "title": "[EYES Platform] Гайд по визуалу Eyes guide 01 conscious visual (2022)",
+    "url": "https://disk.yandex.ru/d/HJ9OHUzsRBlUPQ",
+    "cloud": "Облако",
+    "category": "Разное"
+  },
+  {
+    "title": "[Кристина Чемелова] Гайд по отоплению (2026)",
+    "url": "https://cloud.mail.ru/public/k9Px/dU7bnQxQN",
+    "cloud": "Облако",
+    "category": "Ремонт и строительство"
+  },
+  {
+    "title": "[Алексей Сабадырь] Голубика от А до Я: Полный гид по выращиванию (2026)",
+    "url": "https://cloud.mail.ru/public/JeWF/taTuzREGi",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Abbas Aga] ShipCat — Создавайте и выпускайте приложения для macOS за минуты, а не дни (2026)",
+    "url": "https://cloud.mail.ru/public/7tLJ/ktk3JPVbE",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] [Семена Алтая] Блокнот-Помощник садовода. Часть 2. Заболевания (2026)",
+    "url": "https://cloud.mail.ru/public/XTiZ/pCeC39NvX",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] [Семена Алтая] Обучение бахчеводству (2026)",
+    "url": "https://cloud.mail.ru/public/xEi7/tbzJYnfBF",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] [Семена Алтая] Блокнот-помощник садовода. Часть 1. Вредители (2026)",
+    "url": "https://cloud.mail.ru/public/g5Nv/m4dEPSdJd",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] [Семена Алтая] Дневник по выращиванию томатов (2026)",
+    "url": "https://cloud.mail.ru/public/EusB/SFsWTnS32",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] [Семена Алтая] Блокнот-помощник садовода. Часть 3. Питание растений (2026)",
+    "url": "https://cloud.mail.ru/public/DfkV/AU8zsuyKK",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] [Семена Алтая] Инструкция по работе с болезнями и вредителями (2026)",
+    "url": "https://cloud.mail.ru/public/pPN4/v9npcpMYv",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] Методичка по питанию растений (2026)",
+    "url": "https://cloud.mail.ru/public/3tE7/rYhEtnzKN",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] Бахча (2026)",
+    "url": "https://cloud.mail.ru/public/kC4P/2NkjA3U1X",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] Все про томаты от «Т» до «Ы»! (2026)",
+    "url": "https://cloud.mail.ru/public/9g8w/W3F7nJbjT",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Кристина Сидельникова] 3 гайда Огурцы+томаты+салаты дома (2026)",
+    "url": "https://cloud.mail.ru/public/5VFg/q8NF8SCoY",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Кристина Сидельникова] Шпаргалка и гайд. Домашний огород с нуля и Томаты дома (2026)",
+    "url": "https://cloud.mail.ru/public/3BQq/XBgAVoiyu",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Елена Носова] Гайд «Растения для озеленения» (2026)",
+    "url": "https://cloud.mail.ru/public/dNFK/fePDR2X8x",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Александра Калугина] [TutorPlace] Ландшафтный дизайн (2024)",
+    "url": "https://cloud.mail.ru/public/qLCQ/oh2x49HjR",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ольга Красулина] [Школа Ольги Красулиной] Онлайн-курс «Пионы» (2023)",
+    "url": "https://cloud.mail.ru/public/c3GR/jWLWwA28C",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ольга Красулина] [Школа Ольги Красулиной] Создание малоуходных цветников (2025)",
+    "url": "https://www.mediafire.com/file/mr5vp40buop76oy",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Герман Бажанов] [TutorPlace] Флористика (2024)",
+    "url": "https://cloud.mail.ru/public/WjaC/q4NersS6x",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[TutorPlace] Уход за домашними растениями (2024)",
+    "url": "https://cloud.mail.ru/public/wCnW/qYtT38gsz",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[TutorPlace] Грибы (2025)",
+    "url": "https://cloud.mail.ru/public/nV1R/8MUGAXCzk",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Илья Васецкий] [anfi] Ландшафтный дизайн (2025)",
+    "url": "https://cloud.mail.ru/public/nCQj/HvNbQQCuJ",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Яна Строинская] [plants.coach] Лагерь с цветочками 4.0 (2024)",
+    "url": "https://cloud.mail.ru/public/CYsS/b564A1LEs",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Дмитрий Петров] [anfi] Садоводство своими руками (2025)",
+    "url": "https://cloud.mail.ru/public/nSmR/rFf519hc2",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ольга Борисова] [Питомник растений Глория] Зеленое черенкование. Выращивай и зарабатывай (2025)",
+    "url": [
+      "https://www.mediafire.com/file/64sao9w0zdmpamw",
+      "https://www.mediafire.com/file/o6vaurpdpj8q9r2",
+      "https://www.mediafire.com/file/ca3l6xic5xafp40",
+      "https://www.mediafire.com/file/4px5b9iz633zv1i"
+    ],
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Екатерина Шульце, Ольга Кочержук, Виктория Шелдовицина] [Школа ландшафтного дизайна ВИД] Сад для себя (2025)",
+    "url": "https://cloud.mail.ru/public/R4Lp/GM4Qn2KCj",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Елена Савич] [Умный садовник] Декоративные кустарники: Живые изгороди и другие живописные формы (2025)",
+    "url": "https://cloud.mail.ru/public/GFqG/DimSRVpnj",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Людмила Гиевая] [Умный садовник] Многолетники: Создание малоуходных цветников (2024)",
+    "url": "https://cloud.mail.ru/public/rzd2/KxTjThPxd",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Марина Берестова] Сад или ад (2024)",
+    "url": "https://cloud.mail.ru/public/dWFi/rXUJoQy8i",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Елена Смирнова] [Зеленая стрела] Выращивание овощей в теплице на садовом участке (2021)",
+    "url": "https://cloud.mail.ru/public/5tr1/AeZTKYtHY",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] 10+ готовых решений, чтобы замаскировать ваш забор (2025)",
+    "url": "https://cloud.mail.ru/public/F2Xz/gx4F9M1Tq",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Валерий Медведев] Портфель огородника томатоведа (2021)",
+    "url": "https://cloud.mail.ru/public/Ewfu/E8v595gju",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] Схемы посадки кустарников в современном саду (2025)",
+    "url": "https://cloud.mail.ru/public/4JFr/N1hnugRxx",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Яна Строинская] [plants.coach] Что делать если у вас растение? (2024)",
+    "url": "https://cloud.mail.ru/public/kJe1/9A4QyrxnH",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Марина Шевлякова] [Умный садовник] Органическое овощеводство: планирование и создание малоуходного огорода (2025)",
+    "url": "https://cloud.mail.ru/public/RR88/6keki9DSJ",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Марина Берестова] Гид Вау-цветники для зон зимостойкости от 2 до 8 (2025)",
+    "url": "https://cloud.mail.ru/public/FXRT/q4LhrVqVh",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Кристианна Виниченко, Ольга Борисова] Прививки растений (2021)",
+    "url": "https://cloud.mail.ru/public/4jGf/rXB87oobC",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Кристианна Виниченко] Сад и ландшафт с нуля (2022)",
+    "url": "https://cloud.mail.ru/public/FBPm/UvNJdKEsg",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Мила Хейл] Ландшафтный дизайн для лентяев (2017)",
+    "url": "https://www.mediafire.com/file/n7aqj82pvygg5ew",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] Принципы подбора растений для неприхотливого цветника (2018)",
+    "url": "https://www.mediafire.com/file/cz520fio6vl4uyk",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] Хвойные. Выбираем место и способ посадки (2018)",
+    "url": "https://www.mediafire.com/file/15qsamknw4wrwx5",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Кристианна Виниченко] Мир огурцов (2022)",
+    "url": "https://cloud.mail.ru/public/46PX/Kj3rrgs2d",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Светлана Золотарёва] ТОМАТ Уход и защита томатов от болезней и вредителей (2025)",
+    "url": "https://cloud.mail.ru/public/McjT/gDhxCUid6",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Рон Финли] [MasterClass] Рон Финли учит садоводству (2024)",
+    "url": "https://cloud.mail.ru/public/efy1/XvphpWXK2",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Елена Попова] [Школа флористики Елены Поповой] Интерьерная флористика и сухоцветы. 2 ступень Profi Level (2024)",
+    "url": "https://cloud.mail.ru/public/G1dX/hKbFak481",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] 12 видов цветов, которые должны быть в каждом цветнике (2018)",
+    "url": "https://www.mediafire.com/file/dcyyze4nxzkohji",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] 3 главных вопроса про хвойные растения: что, где и с чем посадить (2018)",
+    "url": "https://www.mediafire.com/file/29k26hyyg48quxv",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] Порядок действий на участке: от плана к красивому саду (2018)",
+    "url": "https://www.mediafire.com/file/xerx42g9hsbhnjl",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Земледелие] Школа больших урожаев (2024)",
+    "url": "https://cloud.mail.ru/public/HTd2/7TJ55Ahpk",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Александра Свидерская, Игорь Краюшкин] [Умный садовник] Биопрепараты — современные методы защиты растений (2024)",
+    "url": "https://cloud.mail.ru/public/i5i6/jg2uSziW4",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Людмила Иванова] Помидорное изобилие (2024)",
+    "url": "https://cloud.mail.ru/public/TgzW/UnXPnR91Z",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Людмила Иванова] Земляничная радость (2020)",
+    "url": "https://cloud.mail.ru/public/Sec9/Dre9uRFZn",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ольга Кибалюк, Павел Траннуа, Данила Горюнов] [Strogoorganic] Система органического садоводства для занятых женщин (2024)",
+    "url": [
+      "https://cloud.mail.ru/public/VRKC/PLzpzRv2q",
+      "https://cloud.mail.ru/public/qoBX/pQ72cqWgx"
+    ],
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[akademiagm] Конгресс питомниководов (2024)",
+    "url": [
+      "https://www.mediafire.com/file/q8nxaq3hgmvcf1c",
+      "https://www.mediafire.com/file/no8lu7jbrrsb8qq",
+      "https://www.mediafire.com/file/1uef1f1nyva1nn8"
+    ],
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ярослава Степанчук] [Земля PRO] Мой огород 2025 (2025)",
+    "url": "https://cloud.mail.ru/public/A5Ui/WkTkNUWrz",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Андрей Дарусенков] Дорога к дереву мечты (2025)",
+    "url": "https://www.mediafire.com/file/lc2jeuhlpvohuf6",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ксения Бандорина] [Международная Школа Дизайна] Новые тренды в ландшафтном дизайне. Сезон 2025 (2025)",
+    "url": "https://cloud.mail.ru/public/B77F/vU2uYWMxG",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Серова] [Plants_zasteklom] Реанимация растений (2025)",
+    "url": "https://www.mediafire.com/file/6hnsq5t5du1mamy",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Софья Шамрай] Садовая роза: от яслей до выпускного (2025)",
+    "url": [
+      "https://cloud.mail.ru/public/PaDJ/eCqrfBvPb",
+      "https://cloud.mail.ru/public/jWQv/aFBEEdVxX"
+    ],
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Инфоурок] Организация деятельности по выполнению флористических работ (2022)",
+    "url": "https://www.mediafire.com/file/jv57be1k1dmqcg1",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[НИИДПО] Клубника в теплице и открытом грунте - плюсы и минусы (2024)",
+    "url": "https://www.mediafire.com/file/h6e5m6d6kezp4hy",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктория Карелина] [Семена Алтая] Блокнот садовода. Второе издание (2024)",
+    "url": "https://www.mediafire.com/file/qz3hyidn3gy726u",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[НИИДПО] Пасленовые - биология и агротехника (2024)",
+    "url": "https://www.mediafire.com/file/tov18e6zjzrt0c9",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Татьяна Смирнова] Основные принципы обрезки гортензий (2024)",
+    "url": "https://www.mediafire.com/file/8hj8rljbtngrsfb",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Виктор Шушкевич] Проект утеплённого курятника на 15-25 кур (2024)",
+    "url": "https://www.mediafire.com/file/bf5gfl6rnvxt2pa",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[700Дизайн] Ландшафтный дизайн-проект. Каталог №2 (2015)",
+    "url": "https://www.mediafire.com/file/ucg60k4lwy462i4",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] Как сделать благоустройство участка с наименьшими затратами сил, времени и средств (2018)",
+    "url": "https://www.mediafire.com/file/5d9sl8s4z2vywot",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Владислав Ковальчук] [АППМ] Питомник растений: бизнес или занятие для души? Подводные камни (2024)",
+    "url": "https://cloud.mail.ru/public/Fdcw/gVQM8B7cT",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] Принципы устройства неприхотливого сада (2020)",
+    "url": "https://cloud.mail.ru/public/BnKZ/UswTmJzSZ",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Сергей Дьяков] Морковь без проблем (2024)",
+    "url": "https://cloud.mail.ru/public/Hmab/X1Nd6CDwU",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Вячеслав Грисюк, Юлия Петровна] [Дачный агроном] Видеоуроки Клубника от А до Я (2022)",
+    "url": "https://cloud.mail.ru/public/tYZA/kGNiDng1N",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Серова] [Plants_zasteklom] Организация искусственного освещения (2024)",
+    "url": "https://cloud.mail.ru/public/djhK/vw9XLB7pB",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Инфоурок] Основы гидропоники и вертикального земледелия - технологии и способы проектирования (2024)",
+    "url": "https://cloud.mail.ru/public/fFX1/paRzgdnmu",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ева. Сад своими руками] Ландшафт (2024)",
+    "url": [
+      "https://cloud.mail.ru/public/bXp7/w1eVG4UaG",
+      "https://cloud.mail.ru/public/oycb/QcZ42REL8",
+      "https://cloud.mail.ru/public/ziBp/wTW534Zix",
+      "https://cloud.mail.ru/public/zdKg/Hjb8WR3BF",
+      "https://cloud.mail.ru/public/yA7r/4XgqxJ77f",
+      "https://cloud.mail.ru/public/mxjB/KM67DruaA"
+    ],
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Инфоурок] Современное растениеводство: технологии и методы для получения высоких и качественных урожаев (2022)",
+    "url": "https://cloud.mail.ru/public/R27Y/C8DWfB6C7",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Вячеслав Грисюк] Правильный курс (2024)",
+    "url": "https://cloud.mail.ru/public/zRQW/f4txwusgX",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Марина Берестова] Идеальный цветник 2.0 (2024)",
+    "url": "https://cloud.mail.ru/public/StUt/8JfDkkWCs",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Анна Акинина] [Школа нетипичного фермера] Нетипичная шпаргалка о томатах (2024)",
+    "url": "https://cloud.mail.ru/public/xph7/txHvnMbq6",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Иван Шаферов] [Garden Group] Альбом готовых решений. Часть 2 (2024)",
+    "url": "https://cloud.mail.ru/public/xU8n/y6KPArz2V",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Серова] [Plants_zasteklom] Озелени свой дом. Тариф Мне только посмотреть (2022)",
+    "url": "https://cloud.mail.ru/public/cieU/iuFzpY5qo",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Вячеслав Грисюк, Юлия Петровна] [Дачный агроном] Огуречный курс (2022)",
+    "url": "https://cloud.mail.ru/public/SZv9/kpY91uEu5",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Анна Акинина] [Школа нетипичного фермера] Как вывести свой участок на самообеспечение и начать на нем зарабатывать (2019)",
+    "url": "https://cloud.mail.ru/public/m1w1/Emc1Ndk1C",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Екатерина Фролова] [Local Flowers] Школа цветочного фермера (2024)",
+    "url": "https://cloud.mail.ru/public/LQuu/MHuoK6sLD",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Серова] [Plants_zasteklom] Как стать озеленителем (2023)",
+    "url": "https://cloud.mail.ru/public/X1xd/Ls8x9XL5R",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Татьяна Холомьева] Питомник от нуля до миллиона 5.0 (2023)",
+    "url": [
+      "https://cloud.mail.ru/public/2ncH/yTPLz74i9",
+      "https://cloud.mail.ru/public/ci9A/pDN14FZyB"
+    ],
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Иван Шаферов] [Garden Group] Альбом готовых решений для цветников (2023)",
+    "url": "https://cloud.mail.ru/public/aXCS/FWwQ38D1L",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[АгроЭкоШкола Садоводов] Выращивание рассады от А до Я. Узнайте все секреты (2023)",
+    "url": "https://cloud.mail.ru/public/UY79/LpXvDH6zV",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Екатерина Кузнецова] [puzzlebrain] Ландшафтный дизайн: принципы, правила, рекомендации (2022)",
+    "url": "https://cloud.mail.ru/public/PxWw/cxVbbzn9G",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ольга Красулина] [Школа Ольги Красулиной] 4 шага к цветнику (2022)",
+    "url": "https://cloud.mail.ru/public/V641/ax9AWe6rY",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Александра Свидерская, Екатерина Гайдукова] [Умный садовник] Компост животворящий. Как превратить отходы в урожай (2023)",
+    "url": "https://cloud.mail.ru/public/ufuM/Ef6jzVWvK",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Дмитрий Лянгузов, Дмитрий Звонка] [Умный садовник] Мифы о газоне. 38 заблуждений о лужайках (2023)",
+    "url": "https://cloud.mail.ru/public/1oVz/6yA8BzKxZ",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Елена Арифулина] Проектируем лесные сады (2023)",
+    "url": "https://cloud.mail.ru/public/ryac/kg4ZsUGGh",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Дмитрий Звонка] Сад мечты своими руками (2020)",
+    "url": "https://cloud.mail.ru/public/sYyK/8Wsp7fYVL",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Салават Валишин] [Земельный вопрос] Моя Дача (2023)",
+    "url": "https://cloud.mail.ru/public/vNVW/nRy9ZJjBB",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Евгения Петрова, Татьяна Чернова, Инна Садыкова] [ХочуХобби] Зонирование участка (2023)",
+    "url": "https://cloud.mail.ru/public/4yNS/b9MhqVTFd",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Диас Тастанбеков] [Udemy] Гидропоника для начинающих (2023)",
+    "url": "https://cloud.mail.ru/public/YAzb/rNkBeL1d2",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Анна Акинина] [Школа нетипичного фермера] Рассада без досады. Овощная рассада Новые культуры (2023)",
+    "url": "https://cloud.mail.ru/public/cqRu/Cij187fHF",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Николай Курдюмов] [Strogoorganic] Система органического садоводства для занятых женщин (2022)",
+    "url": "https://cloud.mail.ru/public/DFro/yQTQXFdxr",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Анна Акинина] [Школа нетипичного фермера] Рассада без досады. Овощная + цветочная рассада (2022)",
+    "url": "https://cloud.mail.ru/public/XNj1/TsPjAa5e8",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Елена Лейн] [Правое полушарие интроверта] Как вырастить джунгли на своем подоконнике (2023)",
+    "url": "https://cloud.mail.ru/public/y5Zn/7Y2xSv6Dn",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Garden Foresta] Комплексный уход за садом по месяцам (2022)",
+    "url": "https://cloud.mail.ru/public/Ymsv/DC8jrF7j2",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Серова] [Plants_zasteklom] Вертикальное озеленение (2022)",
+    "url": "https://cloud.mail.ru/public/dCEC/DxYhkmkTJ",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Вячеслав Грисюк, Юлия Петровна] [Дачный агроном] Ягодный курс (2021)",
+    "url": "https://disk.yandex.ru/d/cNS3yTJvn0FMWA",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Вячеслав Грисюк, Юлия Петровна] [Дачный агроном] Фруктовый курс (2021)",
+    "url": "https://disk.yandex.ru/d/ySt8tfkeD1zh2g",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ирина Игорек] Руководство по выращиванию и уходу за комнатными растениями (2022)",
+    "url": "https://disk.yandex.ru/d/SYzhhFLd-cFboQ",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] Готовые планы цветников из многолетников, растущих на каждом участке (2022)",
+    "url": "https://disk.yandex.ru/d/dqXsG--0acbOtg",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Анна Акинина] [Школа нетипичного фермера] Рассада без досады. Овощная рассада (2022)",
+    "url": "https://disk.yandex.ru/d/LbpKM32LFhaDwA",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Варя Баркалова] [Т—Ж] Как озеленить дом (2021)",
+    "url": "https://disk.yandex.ru/d/we0G4z-fPYoMPA",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Катя Spottykit] Огород на подоконнике: пошаговое руководство. Premium комплект (2021)",
+    "url": "https://disk.yandex.ru/d/R9O-rIhnEQtq9w",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "Технология создания вертикальных садов и огородов (Пароль: cGABzJh8ZDzX)",
+    "url": "https://disk.yandex.ru/d/mTeMYVQecqmJlw",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Геннадий Распопов] Эко сад и огород. Книга для тех, кто хочет сохранить здоровье (2018)",
+    "url": "https://disk.yandex.ru/d/_wLG92WziN6iqA",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Анатолий Орлов] Ландшафт твоей мечты (2014)",
+    "url": "https://yadi.sk/d/GQ4xCyKyFQurvg",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] Как избавиться от сорняков (2021)",
+    "url": "https://disk.yandex.ru/d/mUjdi0CC1vq0Mw",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Катя Spottykit] Крепкая рассада овощей и пряных трав от А до Я (2021)",
+    "url": "https://disk.yandex.ru/d/K_sduJ9dg5bXoA",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "Закрытые материалы проекта «Прививка и перепрививка плодовых деревьев»",
+    "url": "https://disk.yandex.ru/d/f-d0XMQpgMFu7g",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Джефф Лоутен, Николай Курдюмов, Павел Траннуа, Зепп Хольцер, Адалет Зейналов, Андрей Туманов, Данила Горюнов, Эля Ямилева] [Strogoorganic] Органическое Садоводство: Международная конференция (2021)",
+    "url": "https://disk.yandex.ru/d/nnL9HA2xvtAjzg",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Николай Рабушко] Прививка плодовых деревьев (2013)",
+    "url": "https://disk.yandex.ru/d/mLKYnQZnP_1aDQ",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Сергей Дьяков] ЭМ-эликсир для Дачи и Приусадебного Участка + Бонусы (2014)",
+    "url": [
+      "https://disk.yandex.ru/d/VULD_AYP7r2wGA?w=1",
+      "https://disk.yandex.ru/d/quOp891_9PyENg?w=1"
+    ],
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Наталья Мягкова] [Сад по-новому] Как за 7 шагов сделать план красивого сада (2018)",
+    "url": "https://www.mediafire.com/file/kev5arpzqbc5ebw",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Алина Рабушко] [sadby] Коллекция цветников. 73 авторских цветника для Вашего сада (2020)",
+    "url": "https://yadi.sk/d/l_Xk8uMBjpnnLw",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Юрий Фролов] Инфопродукт №16 Запись семинара по Органическому земледелию (2015)",
+    "url": "https://cloud.mail.ru/public/5x3z/56VPf6zyC",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ольга Пупасова-Максимова] Минимизируй работы в саду (2018)",
+    "url": "https://disk.yandex.ru/d/SAASXFaukEc0RQ",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Концерн-ПИКъ] Чертежи солнечного био-вегетария площадью 64 кв.м. (2016)",
+    "url": "https://www.mediafire.com/file/uyf0he2vaozkpbz",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Ярослав Матвеев] Секреты выращивания индюков в домашних условиях",
+    "url": "https://cloud.mail.ru/public/8o25/27rf45S8A",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Владимир Почеевский] Буровая установка Родник (2016)",
+    "url": "https://www.mediafire.com/file/br23u1lplmu3b8o",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Валерий Железов] Плодовый питомник (2015)",
+    "url": "https://yadi.sk/d/b5bkjTu32cWQ3g?w=1",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Сергей Дьяков] Универсальная баклажечная увлажнительная система",
+    "url": "https://disk.yandex.ru/d/N1Qg3EHS_85pDw",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Игорь Лядов] Минимум работы, максимум урожая! Метод Игоря Лядова для любой почвы",
+    "url": "https://disk.yandex.ru/d/j_0_Tod6OweERQ",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Владимир Почеевский] Устройство для стимуляции роста растений «GREENLIFT»",
+    "url": "https://disk.yandex.ru/i/dJIl0vPqQM4wPg",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Алексей Раков] ВермиФерма (2014)",
+    "url": "https://disk.yandex.ru/d/43zel_3qs1QjPA",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Николай Рабушко] Обрезка кустарников. Плодовые. Декоративные. Уход за ними",
+    "url": [
+      "https://disk.yandex.ru/d/-ubAQrVx_bN9cA",
+      "https://disk.yandex.ru/d/q82VHCg4jEsBZg",
+      "https://disk.yandex.ru/d/2kEpTV4h1XwGrw"
+    ],
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Борис Бублик] Огород по-новому. Революционный метод «ничего-не-делания» (2013)",
+    "url": "https://disk.yandex.ru/d/J-rlTarj27ARoA",
+    "cloud": "Облако",
+    "category": "Сад и огород"
+  },
+  {
+    "title": "[Саша Савина] Швейный заговор. Месяц 1: Брюки (2026)",
+    "url": "https://cloud.mail.ru/public/znyo/cA9ZevkPR",
     "cloud": "Облако",
     "category": "Сделай сам"
   },
   {
-    "title": "[Вероника Еленич] [Grenka87knit] Шапка из остатков (2026)",
-    "url": "https://cloud.mail.ru/public/voUi/zDozmMfDn",
+    "title": "[Анастасия Бутина] Материаловедение простым языком (2026)",
+    "url": "https://cloud.mail.ru/public/rGbc/ndmaHeFri",
     "cloud": "Облако",
     "category": "Сделай сам"
   },
   {
-    "title": "[Анна Харитонова] Анатомия шарнирной куклы. База (2026)",
-    "url": "https://cloud.mail.ru/public/96U9/kMHRFn4Gg",
+    "title": "[Ангелина Базан] Эстетика свечей. Тариф Стандартный пакет (2026)",
+    "url": "https://cloud.mail.ru/public/P881/Q4uWS38wf",
     "cloud": "Облако",
     "category": "Сделай сам"
   },
   {
-    "title": "[Владимир Левченко] Подписка на аналитику (Май - Ноябрь 2026)",
-    "url": "https://cloud.mail.ru/public/gBjh/pru7cnjg3",
+    "title": "[Анна Харитонова] Анатомия шарнирной куклы. Модуль 2. Роспись и создание образа куклы (2026)",
+    "url": "https://cloud.mail.ru/public/KAKw/b99vbGKTc",
+    "cloud": "Облако",
+    "category": "Сделай сам"
+  },
+  {
+    "title": "[Ирина Бычковская] Большой курс по смоле (2026)",
+    "url": "https://cloud.mail.ru/public/1iQg/iLaRnKD1o",
+    "cloud": "Облако",
+    "category": "Сделай сам"
+  },
+  {
+    "title": "[Александр Напорко] Левитация кредитки (2026)",
+    "url": "https://cloud.mail.ru/public/6TtZ/4ysnH4bg5",
+    "cloud": "Облако",
+    "category": "Фокусы"
+  },
+  {
+    "title": "[Uskov magic] MAGIC PACK №1 (2018)",
+    "url": "https://disk.yandex.ru/d/_sg7JAygfZRTLg",
+    "cloud": "Облако",
+    "category": "Фокусы"
+  },
+  {
+    "title": "[Леннарт Грин] Green magic (1993)",
+    "url": "https://disk.yandex.ru/d/CnfmsTvFRIipuw",
+    "cloud": "Облако",
+    "category": "Фокусы"
+  },
+  {
+    "title": "[Денис Винокуров] Взломать карты (2017)",
+    "url": "https://disk.yandex.ru/i/QQGjUw9kiAaLpw",
+    "cloud": "Облако",
+    "category": "Фокусы"
+  },
+  {
+    "title": "[Ben Seidman] Alchemy (2010)",
+    "url": "https://disk.yandex.ru/d/teRuToH4KahpDg",
+    "cloud": "Облако",
+    "category": "Фокусы"
+  },
+  {
+    "title": "[Илья Ларионов] 5 крутых фокусов если тебя застали врасплох",
+    "url": "https://disk.yandex.ru/d/yMfARZFWhR7hpQ",
+    "cloud": "Облако",
+    "category": "Фокусы"
+  },
+  {
+    "title": "[Likemagic] Восстановление спички в руках зрителя",
+    "url": "https://cloud.mail.ru/public/6Z4d/5te2384xX",
+    "cloud": "Облако",
+    "category": "Фокусы"
+  },
+  {
+    "title": "Обучение фокусам «The relentless ring»",
+    "url": "https://disk.yandex.ru/d/YjdCJUxOrzB00g?w=1",
+    "cloud": "Облако",
+    "category": "Фокусы"
+  },
+  {
+    "title": "Ментальная техника «Проникающий образ»",
+    "url": "https://disk.yandex.ru/d/OerEd8XNG4Jj4g?w=1",
+    "cloud": "Облако",
+    "category": "Фокусы"
+  },
+  {
+    "title": "[Razb0rka] Разборка отчётов российских компаний и статистики (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/SUM4/SAZfXB1k1",
     "cloud": "Облако",
     "category": "Форекс, трейдинг и инвестиции"
   },
   {
-    "title": "[Сергей Пирогов] [Invest Heroes] Аналитика по рынку РФ и США (С мая 2026)",
-    "url": "https://cloud.mail.ru/public/gS9r/TpUnGW9GD",
+    "title": "[Анар Бабаев] Клуб На пенсию в 35 лет (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/RVeR/ZYWNDwWVh",
     "cloud": "Облако",
     "category": "Форекс, трейдинг и инвестиции"
   },
   {
-    "title": "[Тимофей Мартынов] Подписка на аналитические материалы Smartlab Premium (Ноябрь 2026)",
-    "url": "https://cloud.mail.ru/public/uVVA/BRR3DWrqT",
+    "title": "[Арина Веспер] [Vesperfin] Канал сигналов Vesperfin Stock House (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/pBGi/fF5rieT4G",
     "cloud": "Облако",
     "category": "Форекс, трейдинг и инвестиции"
   },
   {
-    "title": "[Дмитрий Черемушкин] [Wall Street Pro] Стратегический вебинар по глобальному рынку (США) (Ноябрь 2026)",
-    "url": "https://cloud.mail.ru/public/vPBh/5na8MyoHc",
+    "title": "[Николай Мячин] Простые финансы. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/hVKe/FJhTMERTA",
     "cloud": "Облако",
     "category": "Форекс, трейдинг и инвестиции"
   },
   {
-    "title": "[Владимир «ПовелИИтель» Толгский] Нейротворцы PRO. Ноябрь (2026)",
-    "url": "https://cloud.mail.ru/public/8mPA/SUpd2nykx",
+    "title": "[Алексей Кречетов] [ProfitGateClub] Подписка на телеграм канал. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/nE4n/okXWA36aH",
+    "cloud": "Облако",
+    "category": "Форекс, трейдинг и инвестиции"
+  },
+  {
+    "title": "[Денис Сучилин] [Ecworld.fund] Скрытые записи. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/hnXu/VBnD1qM6q",
+    "cloud": "Облако",
+    "category": "Форекс, трейдинг и инвестиции"
+  },
+  {
+    "title": "[Дмитрий Черёмушкин] [The Wall Street Pro] Подписка на аналитические материалы. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/7u5n/y2JnqtYQH",
+    "cloud": "Облако",
+    "category": "Форекс, трейдинг и инвестиции"
+  },
+  {
+    "title": "[Алексей Антонов] Подписка на контент. Тариф Университет Антонова. Ноябрь (2026)",
+    "url": "https://cloud.mail.ru/public/94Qo/8WdzmrZJg",
+    "cloud": "Облако",
+    "category": "Форекс, трейдинг и инвестиции"
+  },
+  {
+    "title": "[Volodymyr Bazhenov] [Udemy] Алготрейдинг без программирования. С 0 до прибыльного бота (2025)",
+    "url": "https://cloud.mail.ru/public/SHbF/od8KuMxLY",
+    "cloud": "Облако",
+    "category": "Форекс, трейдинг и инвестиции"
+  },
+  {
+    "title": "[Иван Данилов] Кофе с банкиром (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/MChY/j6JFWmYZg",
+    "cloud": "Облако",
+    "category": "Форекс, трейдинг и инвестиции"
+  },
+  {
+    "title": "[Руслан Макушкин] [Левел Ап] Фотобаза (2026)",
+    "url": "https://cloud.mail.ru/public/Fghd/hFKsutGYr",
     "cloud": "Облако",
     "category": "Фото и видео"
   },
   {
-    "title": "[Sant Kumar] [Udemy] Adobe Premiere Pro 2026: ИИ-инструменты и видеомонтаж (2026)",
-    "url": "https://cloud.mail.ru/public/Bik2/sfaPZPyv9",
-    "cloud": "Облако",
-    "category": "Фото и видео"
-  },
-  {
-    "title": "[Наталия Цыганова] Ци Мэнь и Фэн Шуй (2026)",
-    "url": "https://cloud.mail.ru/public/vPhi/G8FzQhW5u",
+    "title": "[Константин Дараган] Подписка на контент «Комментарий астролога» (Ноябрь 2026)",
+    "url": "https://cloud.mail.ru/public/Bwkh/2P1agynEY",
     "cloud": "Облако",
     "category": "Эзотерика и оккультизм"
   },
   {
-    "title": "[Натан Брайн] Даосская алхимия от Ван Липина Том 3 (часть 1 из 3)",
-    "url": "https://cloud.mail.ru/public/2dLb/XakVH27HZ",
+    "title": "[Елена Донская] [Академия Кайдзен] Волшебная карта желаний (2026)",
+    "url": "https://cloud.mail.ru/public/h1Z2/GjT7WeCPq",
     "cloud": "Облако",
     "category": "Эзотерика и оккультизм"
   },
   {
-    "title": "[Натан Брайн] Даосская алхимия от Ван Липина Том 2 (Часть 3 из 3)",
-    "url": "https://cloud.mail.ru/public/zm3T/sFqEvyubN",
+    "title": "[Марьяна Романова] Холод как учитель. Зимний практикум и развитии силы (2026)",
+    "url": "https://cloud.mail.ru/public/GMFL/tdTgSPum2",
     "cloud": "Облако",
     "category": "Эзотерика и оккультизм"
   },
   {
-    "title": "[Натан Брайн] Даосская алхимия от Ван Липина Том 2 (Часть 2 из 3)",
-    "url": "https://cloud.mail.ru/public/YihF/q2z3p2Unv",
+    "title": "[Альме Босси] [AlmeBossi] Род (2026)",
+    "url": "https://cloud.mail.ru/public/BMxz/fjxwR4UKJ",
     "cloud": "Облако",
     "category": "Эзотерика и оккультизм"
   },
   {
-    "title": "[Натан Брайн] Даосская алхимия от Ван Липина Том 2 (Часть 1 из 3)",
-    "url": "https://cloud.mail.ru/public/uymU/ZZxLvweNM",
+    "title": "[Альме Босси] [AlmeBossi] Отливка воском Про (2026)",
+    "url": "https://cloud.mail.ru/public/BqKt/4Wpj5SmAd",
     "cloud": "Облако",
     "category": "Эзотерика и оккультизм"
   },
   {
-    "title": "[Натан Брайн] Даосская алхимия от Ван Липина. Том 1. Часть 2",
-    "url": "https://cloud.mail.ru/public/x4Ht/ABgUMQQBR",
+    "title": "[Роман Сафронов] [Новые Грани] Хроники Акаши. Тариф С куратором (2026)",
+    "url": "https://cloud.mail.ru/public/Pzne/5AW7eVDYq",
     "cloud": "Облако",
     "category": "Эзотерика и оккультизм"
-  },
-  {
-    "title": "[Натан Брайн] Даосская алхимия от Ван Липина. Том 1. Часть 1",
-    "url": "https://cloud.mail.ru/public/8sTx/1ZvUvmrMC",
-    "cloud": "Облако",
-    "category": "Эзотерика и оккультизм"
-  },
-  {
-    "title": "[Лиа Мукатаридзе] Сакральный творческий клуб (Июль - Ноябрь 2026)",
-    "url": "https://cloud.mail.ru/public/9ky9/r6b5x1oEs",
-    "cloud": "Облако",
-    "category": "Эзотерика и оккультизм"
-  },
-  {
-    "title": "[Лиа Мукатаридзе] Код Творца. Тариф Самостоятельный (2026)",
-    "url": "https://cloud.mail.ru/public/CgEa/JixKUYnrn",
-    "cloud": "Облако",
-    "category": "Эзотерика и оккультизм"
-  },
-  {
-    "title": "[Мария Гнатовская] Персональный прогноз на 2027 год по Ба Цзы (2026)",
-    "url": "https://cloud.mail.ru/public/THxf/6uYeBko7c",
-    "cloud": "Облако",
-    "category": "Эзотерика и оккультизм"
-  },
-  {
-    "title": "[Марта Николаева-Гарина] PRO-Деньги (2022)",
-    "url": "https://cloud.mail.ru/public/rcSL/R2Wc6w2r8",
-    "cloud": "Облако",
-    "category": "Эзотерика и оккультизм"
-  },
-  {
-    "title": "[Марта Николаева-Гарина] Колесо жизни (2019)",
-    "url": "https://cloud.mail.ru/public/RMWb/VvT6SSUTZ",
-    "cloud": "Облако",
-    "category": "Эзотерика и оккультизм"
-  },
-  {
-    "title": "[Ильяс Низамутдинов] 1С + OpenCode: Профессиональная разработка. Instructions, Skills, MCP (2026)",
-    "url": "https://cloud.mail.ru/public/1p9L/ZLqHZ2LyD",
-    "cloud": "Облако",
-    "category": "Программирование и администрирование"
   }
 ]
